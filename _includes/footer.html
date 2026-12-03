@@ -1,7 +1,32 @@
 <footer class="site-footer">
-  &copy; {{ 'now' | date: '%Y' }} MeuPMS ·
-  <a href="{{ '/privacidade/' | relative_url }}">Privacidade</a> ·
-  <a href="#" data-cookie-open>Preferências de cookies</a>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
+      <p>Sistema de gestão hoteleira simples e completo para hotéis e pousadas.</p>
+    </div>
+    <nav class="footer-col" aria-label="Navegação do rodapé">
+      <h2 class="footer-title">Site</h2>
+      <a href="{{ '/recursos/' | relative_url }}">Recursos</a>
+      <a href="{{ '/planos/' | relative_url }}">Planos</a>
+      <a href="{{ '/hotel-dos-nobres/' | relative_url }}">Hotel dos Nobres</a>
+      <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+    </nav>
+    <div class="footer-col">
+      <h2 class="footer-title">Contato</h2>
+      <a href="{{ '/contato/' | relative_url }}">Fale conosco</a>
+      {% if site.data.site.whatsapp != "" %}<a href="https://wa.me/{{ site.data.site.whatsapp }}">WhatsApp</a>{% endif %}
+      {% if site.data.site.email != "" %}<a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>{% endif %}
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-title">Legal</h2>
+      <a href="{{ '/privacidade/' | relative_url }}">Privacidade e cookies</a>
+      <a href="#" data-cookie-open>Preferências de cookies</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; {{ 'now' | date: '%Y' }} MeuPMS. Todos os direitos reservados.</span>
+    <span>Feito em Poços de Caldas, MG</span>
+  </div>
 </footer>
 
 <div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-title" hidden>
