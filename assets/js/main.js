@@ -1,0 +1,61 @@
+(function () {
+  var root = document.documentElement;
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+  /* ---------- Tema: system | light | dark ---------- */
+  function savedTheme() {
+    try { return localStorage.getItem("theme") || "system"; } catch (e) { return "system"; }
+  }
+  function applyTheme(choice) {
+    var resolved = choice === "system" ? (mq.matches ? "dark" : "light") : choice;
+    root.setAttribute("data-theme", resolved);
+    root.setAttribute("data-theme-choice", choice);
+    document.querySelectorAll("[data-theme-choice]").forEach(function (b) {
+      if (b.tagName === "BUTTON") b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-choice") === choice));
+    });
+  }
+  document.querySelectorAll("button[data-theme-choice]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var c = b.getAttribute("data-theme-choice");
+      try { localStorage.setItem("theme", c); } catch (e) {}
+      applyTheme(c);
+    });
+  });
+  mq.addEventListener("change", function () { if (savedTheme() === "system") applyTheme("system"); });
+  applyTheme(savedTheme());
+
+  /* ---------- Consentimento de cookies ---------- */
+  var box = document.getElementById("cookie");
+  if (!box) return;
+  var custom = document.getElementById("cookie-custom");
+  var actions = box.querySelector(".cookie-actions");
+
+  function stored() {
+    try { return JSON.parse(localStorage.getItem("cookie-consent")); } catch (e) { return null; }
+  }
+  function save(a, m) {
+    try { localStorage.setItem("cookie-consent", JSON.stringify({ analytics: a, marketing: m, date: new Date().toISOString() })); } catch (e) {}
+    box.hidden = true;
+  }
+  function open() {
+    var c = stored() || {};
+    document.getElementById("ck-analytics").checked = !!c.analytics;
+    document.getElementById("ck-marketing").checked = !!c.marketing;
+    custom.hidden = true; actions.hidden = false; box.hidden = false;
+  }
+
+  box.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-cookie]");
+    if (!t) return;
+    var k = t.getAttribute("data-cookie");
+    if (k === "all") save(true, true);
+    else if (k === "none") save(false, false);
+    else if (k === "custom") { custom.hidden = false; actions.hidden = true; }
+    else if (k === "save") save(document.getElementById("ck-analytics").checked, document.getElementById("ck-marketing").checked);
+  });
+  document.querySelectorAll("[data-cookie-open]").forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); open(); });
+  });
+
+  if (!stored()) open();
+})();

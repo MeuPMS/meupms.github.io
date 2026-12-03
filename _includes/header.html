@@ -1,11 +1,16 @@
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="{{ '/' | relative_url }}">Meu<span>PMS</span></a>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
     <nav>
       <a href="{{ '/recursos/' | relative_url }}">Recursos</a>
       <a href="{{ '/hotel-dos-nobres/' | relative_url }}">Hotel dos Nobres</a>
       <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
       <a href="{{ '/contato/' | relative_url }}">Contato</a>
     </nav>
+    <div class="theme-switch" role="group" aria-label="Tema">
+      <button type="button" data-theme-choice="system" title="Seguir o sistema" aria-label="Tema do sistema">{% include icon.html name="monitor" %}</button>
+      <button type="button" data-theme-choice="light" title="Modo claro" aria-label="Modo claro">{% include icon.html name="sun" %}</button>
+      <button type="button" data-theme-choice="dark" title="Modo escuro" aria-label="Modo escuro">{% include icon.html name="moon" %}</button>
+    </div>
   </div>
 </header>

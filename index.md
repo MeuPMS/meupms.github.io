@@ -6,7 +6,7 @@ title: MeuPMS — Sistema de gestão hoteleira
 <section class="hero hero-split">
   <div class="hero-text">
     <span class="badge">Sistema de gestão hoteleira</span>
-    <h1>Meu<span>PMS</span></h1>
+    <h1>{% include brand.html %}</h1>
     <p>Simples e completo para pequenos e médios hotéis e pousadas. Do balcão ao financeiro, tudo em um só lugar.</p>
     <p class="actions">
       <a class="btn" href="{{ '/recursos/' | relative_url }}">Conheça os recursos</a>
@@ -39,5 +39,22 @@ title: MeuPMS — Sistema de gestão hoteleira
     <p><a class="btn btn-outline" href="{{ '/hotel-dos-nobres/' | relative_url }}">Ver o caso</a></p>
   </div>
 </section>
+
+<h2 class="section-title">O que é um PMS?</h2>
+<p class="lead" style="margin:0 auto 12px;text-align:center">PMS (Property Management System) é o sistema de gestão hoteleira: reúne reservas, ocupação, tarifas, hóspedes e financeiro de hotéis e pousadas em um só lugar, no lugar de planilhas e controles soltos.</p>
+
+<h2 class="section-title">Como começar</h2>
+<div class="steps">
+  <div class="step"><h3>Fale conosco</h3><p>Conte como é a sua operação pelo WhatsApp ou e-mail.</p></div>
+  <div class="step"><h3>Cadastre acomodações e tarifas</h3><p>Quartos, camas, unidades e tarifário do seu hotel.</p></div>
+  <div class="step"><h3>Gerencie as reservas</h3><p>Acompanhe ocupação, check-ins e recebimentos.</p></div>
+</div>
+
+<h2 class="section-title">Perguntas frequentes</h2>
+<div class="faq">
+  <details><summary>Para quem o MeuPMS é indicado?</summary><p>Para pequenos e médios hotéis e pousadas que querem organizar reservas, ocupação e financeiro.</p></details>
+  <details><summary>O código é aberto?</summary><p>Sim, o projeto está no GitHub sob a licença MIT.</p></details>
+  <details><summary>Como falo com a equipe?</summary><p>Pela página de <a href="{{ '/contato/' | relative_url }}">contato</a>, por WhatsApp ou e-mail.</p></details>
+</div>
 
 {% include cta.html %}

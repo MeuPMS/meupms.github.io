@@ -6,7 +6,7 @@ description: "Sobre o MeuPMS: projeto de código aberto (MIT) em ASP.NET Core e 
 ---
 
 <section class="hero">
-  <h1>Sobre o <span>MeuPMS</span></h1>
+  <h1>Sobre o {% include brand.html %}</h1>
 </section>
 
 O MeuPMS é um sistema de gestão hoteleira (PMS, Property Management System) criado por Fabio Nobre a partir da rotina de um hotel de verdade.

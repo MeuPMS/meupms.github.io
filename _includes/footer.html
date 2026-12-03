@@ -1,5 +1,25 @@
 <footer class="site-footer">
   &copy; {{ 'now' | date: '%Y' }} MeuPMS ·
   <a href="{{ site.data.site.github }}">GitHub</a> ·
-  <a href="{{ '/contato/' | relative_url }}">Contato</a>
+  <a href="{{ '/privacidade/' | relative_url }}">Privacidade</a> ·
+  <a href="#" data-cookie-open>Preferências de cookies</a>
 </footer>
+
+<div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-title" hidden>
+  <div class="cookie-head">
+    <span class="icon-box cookie-icon">{% include icon.html name="cookie" %}</span>
+    <h2 id="cookie-title">Você decide o que compartilha.</h2>
+  </div>
+  <p>Usamos cookies essenciais para o site funcionar e, com a sua permissão, cookies de análise e marketing para melhorar sua experiência. <a href="{{ '/privacidade/' | relative_url }}">Saiba mais.</a></p>
+  <div class="cookie-custom" id="cookie-custom" hidden>
+    <label><input type="checkbox" checked disabled> Essenciais (sempre ativos)</label>
+    <label><input type="checkbox" id="ck-analytics"> Análise</label>
+    <label><input type="checkbox" id="ck-marketing"> Marketing</label>
+    <button type="button" class="btn" data-cookie="save">Salvar preferências</button>
+  </div>
+  <div class="cookie-actions">
+    <button type="button" class="btn" data-cookie="all">Aceitar todos</button>
+    <button type="button" class="btn btn-outline" data-cookie="none">Recusar</button>
+    <button type="button" class="btn btn-outline" data-cookie="custom">Personalizar</button>
+  </div>
+</div>
