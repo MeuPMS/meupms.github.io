@@ -6,8 +6,8 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
 <section class="hero hero-split">
   <div class="hero-text">
     <span class="badge">Sistema de gestão hoteleira</span>
-    <h1>{% include brand.html %}</h1>
-    <p>Simples e completo para pequenos e médios hotéis e pousadas. Do balcão ao financeiro, tudo em um só lugar.</p>
+    <h1>Gestão do seu hotel, <span>simples e completa</span></h1>
+    <p>Reservas, mapa de ocupação, tarifas e financeiro em um só lugar, para pequenos e médios hotéis e pousadas.</p>
     <p class="actions">
       <a class="btn" href="{{ '/recursos/' | relative_url }}">Conheça os recursos</a>
       <a class="btn btn-outline" href="{{ '/contato/' | relative_url }}">Fale conosco</a>
