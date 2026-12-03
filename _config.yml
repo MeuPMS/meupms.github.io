@@ -1,0 +1,16 @@
+title: MeuPMS
+tagline: Sistema de gestão hoteleira
+description: "MeuPMS é um sistema de gestão hoteleira (PMS) para pequenos e médios hotéis e pousadas: reservas, mapa de ocupação, financeiro e integrações."
+lang: pt-BR
+url: "https://meupms.github.io"
+baseurl: ""
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
