@@ -32,7 +32,7 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
 </div>
 
 <section class="showcase">
-  <img src="{{ '/assets/img/hotel.svg' | relative_url }}" width="640" height="360" loading="lazy" alt="Ilustração de um hotel">
+  <img class="shot" src="{{ '/assets/img/hotel-site-home.webp' | relative_url }}" width="1100" height="526" loading="lazy" alt="Site do Hotel dos Nobres">
   <div>
     <h2>Em produção no Hotel dos Nobres</h2>
     <p>O MeuPMS nasceu da operação real do Hotel dos Nobres, no centro de Poços de Caldas (MG), e evolui a partir dela.</p>
