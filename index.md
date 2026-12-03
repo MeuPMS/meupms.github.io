@@ -53,7 +53,6 @@ title: MeuPMS — Sistema de gestão hoteleira
 <h2 class="section-title">Perguntas frequentes</h2>
 <div class="faq">
   <details><summary>Para quem o MeuPMS é indicado?</summary><p>Para pequenos e médios hotéis e pousadas que querem organizar reservas, ocupação e financeiro.</p></details>
-  <details><summary>O código é aberto?</summary><p>Sim, o projeto está no GitHub sob a licença MIT.</p></details>
   <details><summary>Como falo com a equipe?</summary><p>Pela página de <a href="{{ '/contato/' | relative_url }}">contato</a>, por WhatsApp ou e-mail.</p></details>
 </div>
 
