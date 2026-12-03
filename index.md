@@ -13,14 +13,14 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
       <a class="btn btn-outline" href="{{ '/contato/' | relative_url }}">Fale conosco</a>
     </p>
   </div>
-  <img class="hero-img" src="{{ '/assets/img/hero-mapa.svg' | relative_url }}" alt="Mapa de ocupação do MeuPMS">
+  <img class="hero-img" src="{{ '/assets/img/hero-mapa.svg' | relative_url }}" width="640" height="400" fetchpriority="high" alt="Mapa de ocupação do MeuPMS">
 </section>
 
 <section class="benefits">
-  <div class="benefit">{% include icon.html name="shield" %}<h3>Menos erros</h3><p>Operação padronizada e conferida.</p></div>
-  <div class="benefit">{% include icon.html name="bolt" %}<h3>Automação</h3><p>Menos tarefas repetitivas.</p></div>
-  <div class="benefit">{% include icon.html name="wallet" %}<h3>Controle financeiro</h3><p>Recebimentos ligados à reserva.</p></div>
-  <div class="benefit">{% include icon.html name="star" %}<h3>Melhor experiência</h3><p>Hóspedes mais bem atendidos.</p></div>
+  <div class="benefit">{% include icon.html name="shield" %}<h2 class="bt">Menos erros</h2><p>Operação padronizada e conferida.</p></div>
+  <div class="benefit">{% include icon.html name="bolt" %}<h2 class="bt">Automação</h2><p>Menos tarefas repetitivas.</p></div>
+  <div class="benefit">{% include icon.html name="wallet" %}<h2 class="bt">Controle financeiro</h2><p>Recebimentos ligados à reserva.</p></div>
+  <div class="benefit">{% include icon.html name="star" %}<h2 class="bt">Melhor experiência</h2><p>Hóspedes mais bem atendidos.</p></div>
 </section>
 
 <h2 class="section-title">O que o MeuPMS faz</h2>
@@ -32,7 +32,7 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
 </div>
 
 <section class="showcase">
-  <img src="{{ '/assets/img/hotel.svg' | relative_url }}" alt="Ilustração de um hotel">
+  <img src="{{ '/assets/img/hotel.svg' | relative_url }}" width="640" height="360" loading="lazy" alt="Ilustração de um hotel">
   <div>
     <h2>Em produção no Hotel dos Nobres</h2>
     <p>O MeuPMS nasceu da operação real do Hotel dos Nobres, no centro de Poços de Caldas (MG), e evolui a partir dela.</p>

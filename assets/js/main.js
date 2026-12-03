@@ -24,6 +24,20 @@
   mq.addEventListener("change", function () { if (savedTheme() === "system") applyTheme("system"); });
   applyTheme(savedTheme());
 
+  /* ---------- Menu mobile ---------- */
+  var header = document.querySelector(".site-header");
+  var toggle = document.querySelector(".menu-toggle");
+  if (header && toggle) {
+    toggle.addEventListener("click", function () {
+      var open = header.classList.toggle("nav-open");
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+    });
+    header.querySelectorAll("nav a").forEach(function (a) {
+      a.addEventListener("click", function () { header.classList.remove("nav-open"); toggle.setAttribute("aria-expanded", "false"); });
+    });
+  }
+
   /* ---------- Consentimento de cookies ---------- */
   var box = document.getElementById("cookie");
   if (!box) return;

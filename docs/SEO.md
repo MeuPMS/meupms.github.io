@@ -32,6 +32,10 @@ Propriedade informada: `sc-domain:meupms.com.br` (propriedade de **domínio**).
 - Depois de verificada, enviar o sitemap em *Sitemaps*: `https://<domínio-do-site>/sitemap.xml`.
 - Se preferir uma propriedade de **prefixo de URL**, o Google fornece uma meta tag. Descomente `webmaster_verifications` no `_config.yml` e coloque o código; o `jekyll-seo-tag` insere a meta tag sozinho.
 
+## Desempenho
+
+Veja [DESEMPENHO.md](DESEMPENHO.md): todo ajuste deve ser testado no PageSpeed Insights e não pode piorar as notas.
+
 ## Pendente
 
 - [ ] **Domínio próprio:** hoje `url` no `_config.yml` é `https://meupms.github.io`. Para o site responder em `meupms.com.br`: criar o arquivo `CNAME` na raiz com `meupms.com.br`, apontar o DNS para o GitHub Pages, ativar o domínio em Settings > Pages e trocar `url` no `_config.yml`. Isso muda canonical, Open Graph e sitemap.
