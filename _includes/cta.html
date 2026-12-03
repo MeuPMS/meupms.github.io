@@ -1,15 +1,16 @@
+{% assign l = page.lang | default: "pt" %}{% assign t = site.data.t[l] %}
 <section class="cta">
-  <h2>Quer conhecer o MeuPMS?</h2>
-  <p>Fale com a gente e veja como o sistema pode simplificar a rotina do seu hotel.</p>
+  <h2>{{ t.cta_title }}</h2>
+  <p>{{ t.cta_text }}</p>
   <p class="actions">
     {% if site.data.site.whatsapp != "" %}
-    <a class="btn" href="https://wa.me/{{ site.data.site.whatsapp }}?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20MeuPMS">{% include icon.html name="whatsapp" %} WhatsApp</a>
+    <a class="btn" href="https://wa.me/{{ site.data.site.whatsapp }}?text={{ t.wa_text | uri_escape }}">{% include icon.html name="whatsapp" %} WhatsApp</a>
     {% endif %}
     {% if site.data.site.email != "" %}
     <a class="btn btn-outline" href="mailto:{{ site.data.site.email }}">{% include icon.html name="mail" %} E-mail</a>
     {% endif %}
     {% if site.data.site.whatsapp == "" and site.data.site.email == "" %}
-    <span class="soon">Canais de contato em breve.</span>
+    <span class="soon">{{ t.cta_soon }}</span>
     {% endif %}
   </p>
 </section>

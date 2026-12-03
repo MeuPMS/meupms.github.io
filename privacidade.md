@@ -3,6 +3,7 @@ layout: default
 title: Privacidade e cookies
 permalink: /privacidade/
 description: "Como o site do MeuPMS usa cookies e armazenamento local."
+alt_url: /en/privacy/
 ---
 
 <section class="hero">

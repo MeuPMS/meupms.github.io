@@ -1,0 +1,40 @@
+- title: Reservations
+  icon: calendar
+  summary: Manage reservations, check-in and check-out in one place.
+  items:
+    - Daily dashboard with check-ins and check-outs
+    - List, create and edit reservations
+    - Availability lookup
+- title: Occupancy map
+  icon: map
+  summary: A quick view of occupancy and the status of each room.
+  items:
+    - Calendar of occupancy by room
+    - Rooms, beds and units management
+- title: Rates
+  icon: tag
+  summary: Rate tables with restrictions to control prices and sales rules.
+  items:
+    - Rate tables
+    - Restrictions by period
+- title: Finance
+  icon: wallet
+  summary: Payments and charges integrated with the reservation.
+  items:
+    - PIX via Sicoob
+    - PagSeguro
+    - Payment methods, fees and receivables
+    - NFS-e (Brazilian service invoice)
+- title: Guests and reviews
+  icon: users
+  summary: Guest records and review tracking.
+  items:
+    - Guest and responsible-person records
+    - Reviews
+- title: Integrations
+  icon: plug
+  summary: Less typing and more compliance.
+  items:
+    - FNRH (Brazilian national guest registration)
+    - CNPJ and postal code lookup
+    - Versioned REST API

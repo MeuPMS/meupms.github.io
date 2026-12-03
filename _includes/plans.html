@@ -1,12 +1,13 @@
+{% assign plans = site.data.pricing %}{% if page.lang == "en" %}{% assign plans = site.data.pricing_en %}{% endif %}
 <div class="plans">
-{% for p in site.data.pricing %}
+{% for p in plans %}
   <div class="plan reveal{% if p.highlight %} featured{% endif %}" style="--d:{{ forloop.index0 | times: 120 }}ms">
     {% if p.badge %}<span class="plan-badge">{{ p.badge }}</span>{% endif %}
     <h2 class="plan-name">{{ p.name }}</h2>
     <p class="plan-price">{{ p.price }}{% if p.period != "" %}<small> {{ p.period }}</small>{% endif %}</p>
     <p class="plan-desc">{{ p.description }}</p>
     <ul class="plan-items">{% for i in p.items %}<li>{{ i }}</li>{% endfor %}</ul>
-    <a class="btn{% unless p.highlight %} btn-outline{% endunless %}" href="{{ '/contato/' | relative_url }}">{{ p.cta }}</a>
+    <a class="btn{% unless p.highlight %} btn-outline{% endunless %}" href="{{ site.data.t[page.lang | default: 'pt'].u_contact | relative_url }}">{{ p.cta }}</a>
   </div>
 {% endfor %}
 </div>

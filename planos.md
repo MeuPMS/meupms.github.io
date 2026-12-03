@@ -3,6 +3,7 @@ layout: default
 title: Planos e preços
 permalink: /planos/
 description: "Planos do MeuPMS: gratuito (pode conter anúncios) e plano fundador por R$ 100 por mês."
+alt_url: /en/plans/
 ---
 
 <section class="hero">

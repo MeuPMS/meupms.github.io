@@ -31,8 +31,11 @@
     toggle.addEventListener("click", function () {
       var open = header.classList.toggle("nav-open");
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      toggle.setAttribute("aria-label", open ? toggle.getAttribute("data-close") : toggle.getAttribute("data-open"));
     });
+    var closeMenu = function () { header.classList.remove("nav-open"); toggle.setAttribute("aria-expanded", "false"); toggle.setAttribute("aria-label", toggle.getAttribute("data-open")); };
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenu(); });
+    document.addEventListener("click", function (e) { if (header.classList.contains("nav-open") && !header.contains(e.target)) closeMenu(); });
     header.querySelectorAll("nav a").forEach(function (a) {
       a.addEventListener("click", function () { header.classList.remove("nav-open"); toggle.setAttribute("aria-expanded", "false"); });
     });
@@ -56,9 +59,10 @@
       var nome = f.nome.value.trim(), fone = f.fone.value.trim();
       if (!nome || fone.replace(/\D/g, "").length < 10) { erro.hidden = false; (nome ? f.fone : f.nome).focus(); return; }
       erro.hidden = true;
-      var linhas = ["Olá! Vim pelo site do MeuPMS.", "", "Nome: " + nome];
-      if (f.hotel.value.trim()) linhas.push("Hotel/pousada: " + f.hotel.value.trim());
-      linhas.push("Telefone: " + fone, "Assunto: " + f.assunto.value);
+      var d = function (k) { return form.getAttribute("data-" + k); };
+      var linhas = [d("intro"), "", d("l-name") + ": " + nome];
+      if (f.hotel.value.trim()) linhas.push(d("l-hotel") + ": " + f.hotel.value.trim());
+      linhas.push(d("l-phone") + ": " + fone, d("l-subject") + ": " + f.assunto.value);
       if (f.msg.value.trim()) linhas.push("", f.msg.value.trim());
       var num = form.getAttribute("data-wa") || "";
       window.open("https://wa.me/" + num + "?text=" + encodeURIComponent(linhas.join("\n")), "_blank", "noopener");

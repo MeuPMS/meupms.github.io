@@ -1,0 +1,100 @@
+pt:
+  code: PT
+  html_lang: pt-BR
+  hreflang: pt-BR
+  site_description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pousadas: reservas, mapa de ocupação, tarifas e financeiro em um só lugar."
+  u_home: /
+  u_features: /recursos/
+  u_plans: /planos/
+  u_hotel: /hotel-dos-nobres/
+  u_about: /sobre/
+  u_contact: /contato/
+  u_privacy: /privacidade/
+  nav_features: Recursos
+  nav_plans: Planos
+  nav_hotel: Hotel dos Nobres
+  nav_about: Sobre
+  nav_contact: Contato
+  theme_group: Tema
+  theme_system: Seguir o sistema
+  theme_light: Modo claro
+  theme_dark: Modo escuro
+  menu_open: Abrir menu
+  menu_close: Fechar menu
+  switch_to: English
+  switch_code: EN
+  switch_title: Read this site in English
+  footer_tagline: Sistema de gestão hoteleira simples e completo para hotéis e pousadas.
+  footer_nav: Navegação do rodapé
+  col_site: Site
+  col_contact: Contato
+  col_legal: Legal
+  contact_us: Fale conosco
+  privacy_cookies: Privacidade e cookies
+  cookie_prefs: Preferências de cookies
+  rights: Todos os direitos reservados.
+  made_in: Feito em Poços de Caldas, MG
+  cta_title: Quer conhecer o MeuPMS?
+  cta_text: Fale com a gente e veja como o sistema pode simplificar a rotina do seu hotel.
+  cta_soon: Canais de contato em breve.
+  wa_text: Olá, quero conhecer o MeuPMS
+  ck_title: Você decide o que compartilha.
+  ck_text: Usamos cookies essenciais para o site funcionar e, com a sua permissão, cookies de análise e marketing para melhorar sua experiência.
+  ck_more: Saiba mais.
+  ck_accept: Aceitar todos
+  ck_refuse: Recusar
+  ck_custom: Personalizar
+  ck_essential: Essenciais (sempre ativos)
+  ck_analytics: Análise
+  ck_marketing: Marketing
+  ck_save: Salvar preferências
+en:
+  code: EN
+  html_lang: en
+  hreflang: en
+  site_description: "MeuPMS is a hotel management system (PMS) for hotels and guesthouses: reservations, occupancy map, rates and finance in one place."
+  u_home: /en/
+  u_features: /en/features/
+  u_plans: /en/plans/
+  u_hotel: /en/hotel/
+  u_about: /en/about/
+  u_contact: /en/contact/
+  u_privacy: /en/privacy/
+  nav_features: Features
+  nav_plans: Plans
+  nav_hotel: Hotel dos Nobres
+  nav_about: About
+  nav_contact: Contact
+  theme_group: Theme
+  theme_system: Follow system
+  theme_light: Light mode
+  theme_dark: Dark mode
+  menu_open: Open menu
+  menu_close: Close menu
+  switch_to: Português
+  switch_code: PT
+  switch_title: Ler este site em português
+  footer_tagline: A simple and complete hotel management system for hotels and guesthouses.
+  footer_nav: Footer navigation
+  col_site: Site
+  col_contact: Contact
+  col_legal: Legal
+  contact_us: Contact us
+  privacy_cookies: Privacy and cookies
+  cookie_prefs: Cookie preferences
+  rights: All rights reserved.
+  made_in: Made in Poços de Caldas, MG, Brazil
+  cta_title: Want to see MeuPMS?
+  cta_text: Talk to us and see how the system can simplify your hotel's routine.
+  cta_soon: Contact channels coming soon.
+  wa_text: Hello, I would like to know MeuPMS
+  ck_title: You decide what you share.
+  ck_text: We use essential cookies to make the site work and, with your permission, analytics and marketing cookies to improve your experience.
+  ck_more: Learn more.
+  ck_accept: Accept all
+  ck_refuse: Refuse
+  ck_custom: Customize
+  ck_essential: Essential (always on)
+  ck_analytics: Analytics
+  ck_marketing: Marketing
+  ck_save: Save preferences

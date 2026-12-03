@@ -1,0 +1,19 @@
+- name: Free
+  price: "R$ 0"
+  period: ""
+  highlight: false
+  description: Start using MeuPMS at no cost.
+  items:
+    - Free to use
+    - May contain ads
+  cta: I want the free plan
+- name: Founder
+  price: "R$ 100"
+  period: "/month"
+  highlight: true
+  badge: Founder plan
+  description: For those who join first and help build MeuPMS.
+  items:
+    - Founder plan, for the first customers
+    - Prices in Brazilian reais (BRL)
+  cta: I want to be a founder

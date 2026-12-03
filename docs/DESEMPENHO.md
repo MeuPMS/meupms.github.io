@@ -1,64 +1,50 @@
-﻿# Desempenho (PageSpeed Insights)
+# Desempenho (PageSpeed Insights)
 
-**Regra do projeto:** toda mudança no site precisa ser testada no PageSpeed Insights **antes de publicar** (ou, no mais tardar, logo depois) e **não pode piorar a nota**. O site deve ter sempre o melhor desempenho possível.
+**Regra do projeto:** toda mudança no site é testada **antes de subir** e **não pode piorar as notas**. O site deve ter sempre o melhor desempenho possível.
 
-## Metas
-
-| Categoria | Meta mínima | Objetivo |
+## Metas (mobile)
+| Categoria | Mínimo | Objetivo |
 |---|---|---|
 | Desempenho | 95 | 100 |
 | Acessibilidade | 95 | 100 |
 | Boas práticas | 100 | 100 |
 | SEO | 100 | 100 |
 
-Métricas de referência (mobile): LCP ≤ 2,5 s (hoje 0,9 s), TBT ≤ 200 ms (hoje 0 ms), CLS ≤ 0,1 (objetivo 0).
-
-Se uma mudança derrubar qualquer nota abaixo da meta, ela só vai para a `main` depois de corrigida, ou com justificativa registrada aqui.
+Referência: LCP ≤ 2,5 s (hoje 0,9 a 1,4 s), TBT 0 ms, CLS 0. Se uma mudança derrubar uma nota abaixo da meta, corrigir antes de ir para a `main` (ou registrar a justificativa aqui).
 
 ## Como testar
-
-### 1. PageSpeed Insights (oficial)
-1. Abrir https://pagespeed.web.dev/
-2. Informar `https://meupms.com.br/` (e também as páginas alteradas: `/recursos/`, `/hotel-dos-nobres/`, `/sobre/`, `/contato/`, `/privacidade/`).
-3. Conferir as abas **Dispositivos móveis** e **Computador**.
-
-### 2. Lighthouse local (mesmo motor do PageSpeed)
-Útil quando a API pública do Google está sem cota (erro 429) ou para testar antes de publicar. Requer Node e Chrome.
-
+### 1. Script do projeto (recomendado)
 ```
-npx lighthouse https://meupms.com.br/ --only-categories=performance,accessibility,best-practices,seo --chrome-flags="--headless=new" --output=json --output-path=lh_mobile.json
-npx lighthouse https://meupms.com.br/ --preset=desktop --only-categories=performance,accessibility,best-practices,seo --chrome-flags="--headless=new" --output=json --output-path=lh_desktop.json
+bash scripts/medir-desempenho.sh                # todas as páginas (pt e en), temas escuro e claro
+bash scripts/medir-desempenho.sh planos/ en/    # só algumas
 ```
+Gera o site, cria duas cópias (uma forçando tema escuro, outra o claro), serve cada uma e roda o Lighthouse mobile. Mostra as notas, LCP, CLS e as falhas. Requer Ruby/Jekyll, Node, Python e Chrome (`CHROME_PATH` se não estiver no caminho padrão).
 
-Para testar a versão local: `bundle exec jekyll serve` e trocar a URL por `http://localhost:4000/`.
+> **Por que os dois temas?** O Chrome local pode abrir em escuro. Os primeiros testes só viram o escuro e o PageSpeed (claro) apontou contraste insuficiente. Sempre testar claro e escuro.
 
-## Boas práticas já adotadas
-- Sem frameworks, fontes externas nem bibliotecas JS: só um CSS e um `main.js` pequenos.
-- Imagens em SVG, com `width` e `height` (evita deslocamento de layout).
-- Imagem principal com `fetchpriority="high"`; imagens abaixo da dobra com `loading="lazy"`.
-- Script de tema no `<head>` para não piscar ao carregar.
-- Um `<h1>` por página e títulos em ordem (h1 → h2 → h3).
-- Ícones SVG inline (sem requisições extras).
-- Layout mobile: cabeçalho em uma linha com menu hambúrguer, botões em largura total e banner de cookies compacto. Testar sempre também em tela pequena.
+### 2. PageSpeed Insights (oficial)
+https://pagespeed.web.dev/ com `https://meupms.com.br/` e as páginas alteradas (abas Mobile e Computador). A API pública sem chave pode dar erro 429 (cota); nesse caso usar o script.
 
-## Animações
-- Só `transform` e `opacity` (não causam deslocamento de layout, CLS continua 0).
-- Entrada ao rolar: classe `.reveal` + `IntersectionObserver` em `assets/js/main.js`. Sem JavaScript, o conteúdo aparece normalmente.
-- Imagem principal flutuando, barras do mapa de ocupação crescendo, sino do logo tocando e brilho no plano fundador.
-- Tudo é desligado quando o usuário tem "reduzir movimento" ativado (`prefers-reduced-motion`).
-- Não animar o elemento do LCP com opacidade (a imagem principal só flutua).
+## Boas práticas adotadas
+- Sem frameworks, fontes externas nem scripts de terceiros. Ícones SVG inline.
+- Imagens em SVG/WebP (largura máx. ~1100 px) com `width`, `height` e `alt`; imagem principal com `fetchpriority="high"`; as demais com `loading="lazy"`.
+- Script de tema no `<head>` (sem piscar).
+- Títulos em ordem; contraste mínimo 4,5:1 nos dois temas (azul `#0369a1`, selo `#c4202a`).
+- Animações só com `transform`/`opacity`, desligadas com `prefers-reduced-motion`; não animar com opacidade o elemento do LCP.
+- Sem JavaScript o conteúdo continua visível.
 
 ## Ao adicionar conteúdo
-- Preferir SVG ou WebP; nunca imagens pesadas sem compressão.
-- Sempre informar `width`, `height` e `alt`.
-- Não incluir scripts de terceiros (analytics, chat, pixels) sem medir o impacto antes.
-- Não pular níveis de títulos.
+Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros sem medir; não pular níveis de título; textos nos dois idiomas.
 
-## Histórico de medições
+## Histórico
+| Data | Escopo | Mobile (desemp./acess./boas prát./SEO) | Observações |
+|---|---|---|---|
+| 2026-12-03 | site publicado, home | 99 / 98 / 100 / 100 | Antes das correções: ordem dos títulos, LCP, CLS 0,067 |
+| 2026-12-03 | build local, home, planos, recursos, contato, hotel | 100 / 100 / 100 / 100 | Tema escuro. Planos: contraste do selo e títulos corrigidos |
+| 2026-12-03 | build local, tema claro | falha de contraste no banner (azul 4,10:1) | Apontado pelo PageSpeed; azul do tema claro escurecido |
+| 2026-12-03 | build local, 5 páginas, tema claro | 100 / 100 / 100 / 100 | Após o ajuste de cores |
+| 2026-12-03 | script, home e planos, escuro e claro | 100 / 100 / 100 / 100 | Script `scripts/medir-desempenho.sh` validado |
 
-| Data | URL | Mobile (Desemp. / Acess. / Boas prát. / SEO) | Desktop | Observações |
-|---|---|---|---|---|
-| 2026-12-03 | meupms.com.br/ | 99 / 98 / 100 / 100 | 100 / 98 / 100 / 100 | Medido com Lighthouse local (API do PageSpeed sem cota). Pendências: ordem dos títulos, descoberta do LCP e CLS 0,067 no mobile — corrigidas na sequência |
-| 2026-12-03 | build local (home) | 100 / 100 / 100 / 100 | não medido | Após correções (títulos, imagens com dimensões, fetchpriority) e novo layout mobile com menu hambúrguer. CLS 0 |
-| 2026-12-03 | build local (home) | 100 / 100 / 100 / 100 | não medido | Após aplicar o novo logo (SVG inline), favicon e imagem de compartilhamento. CLS 0 |
-| 2026-12-03 | build local: home, /planos/, /recursos/ (mobile) | 100 / 100 / 100 / 100 nas três | não medido | Após planos, ilustrações e animações. LCP 0,9 a 1,2 s, CLS 0, TBT 0 ms |
+| 2026-12-03 | script, 14 páginas (pt e en) x 2 temas = 28 medições | **100 / 100 / 100 / 100 em todas**; LCP 0,9 a 1,5 s; CLS 0 | Após versão em inglês, tema quase-preto e novo menu mobile |
+
+Registrar aqui as próximas medições.

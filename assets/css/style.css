@@ -1,25 +1,25 @@
 /* Tema claro (padrão) */
 :root {
   --bg: #f8fafc; --card: #ffffff; --line: #e2e8f0; --text: #0f172a; --muted: #475569;
-  --accent: #0284c7; --accent2: #6366f1; --on-accent: #ffffff; --red: #e23236;
+  --accent: #0369a1; --accent2: #4f46e5; --on-accent: #ffffff; --red: #e23236;
   --header-bg: rgba(248,250,252,.85); --glow1: rgba(2,132,199,.10); --glow2: rgba(99,102,241,.08);
   --shadow: 0 12px 30px rgba(15,23,42,.10);
   color-scheme: light;
 }
 /* Tema escuro */
 :root[data-theme="dark"] {
-  --bg: #0f172a; --card: #1e293b; --line: #334155; --text: #e2e8f0; --muted: #94a3b8;
-  --accent: #38bdf8; --accent2: #818cf8; --on-accent: #0b1220;
-  --header-bg: rgba(15,23,42,.8); --glow1: rgba(56,189,248,.14); --glow2: rgba(129,140,248,.12);
+  --bg: #0a0a0b; --card: #141417; --line: #26262b; --text: #f4f4f5; --muted: #a1a1aa;
+  --accent: #38bdf8; --accent2: #818cf8; --on-accent: #0a0a0b;
+  --header-bg: rgba(10,10,11,.82); --glow1: rgba(56,189,248,.09); --glow2: rgba(129,140,248,.07);
   --shadow: 0 12px 30px rgba(56,189,248,.12);
   color-scheme: dark;
 }
 /* Sem JavaScript: segue o sistema */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    --bg: #0f172a; --card: #1e293b; --line: #334155; --text: #e2e8f0; --muted: #94a3b8;
-    --accent: #38bdf8; --accent2: #818cf8; --on-accent: #0b1220;
-    --header-bg: rgba(15,23,42,.8); --glow1: rgba(56,189,248,.14); --glow2: rgba(129,140,248,.12);
+    --bg: #0a0a0b; --card: #141417; --line: #26262b; --text: #f4f4f5; --muted: #a1a1aa;
+    --accent: #38bdf8; --accent2: #818cf8; --on-accent: #0a0a0b;
+    --header-bg: rgba(10,10,11,.82); --glow1: rgba(56,189,248,.09); --glow2: rgba(129,140,248,.07);
     --shadow: 0 12px 30px rgba(56,189,248,.12);
     color-scheme: dark;
   }
@@ -47,9 +47,13 @@ h1 .logo-ico { display: none; }
 .site-header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: var(--header-bg); border-bottom: 1px solid var(--line); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
 .brand { font-size: 1.5rem; text-decoration: none; }
-.nav nav { display: flex; flex-wrap: wrap; gap: 22px; margin-left: auto; }
-.nav nav a { color: var(--muted); text-decoration: none; font-weight: 500; transition: color .15s; }
-.nav nav a:hover { color: var(--accent); }
+.nav nav { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-left: auto; }
+.nav nav > a { color: var(--muted); text-decoration: none; font-weight: 500; transition: color .15s; }
+.nav nav > a:hover { color: var(--accent); }
+
+.nav-extra { display: flex; align-items: center; gap: 12px; }
+.lang-switch { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: .85rem; font-weight: 700; text-decoration: none; }
+.lang-switch:hover { border-color: var(--accent); color: var(--accent); }
 
 .theme-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
 .theme-switch button { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
@@ -201,7 +205,9 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 .btn:hover { background-position: 100% 0; }
 .icon-box { transition: transform .25s; }
 .card:hover .icon-box { transform: rotate(-6deg) scale(1.08); }
+@keyframes menuIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
+  .js .nav-open nav { animation: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .hero-img, .logo .bell, .plan.featured { animation: none; }
   html { scroll-behavior: auto; }
@@ -216,15 +222,19 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 @media (max-width: 760px) {
   .container { padding: 0 18px; }
 
-  /* Cabeçalho: logo, tema e menu em uma linha só */
-  .nav { flex-wrap: nowrap; gap: 8px; padding-top: 10px; padding-bottom: 10px; position: relative; }
+  /* Cabeçalho: logo e hambúrguer; links, idioma e tema ficam no painel */
+  .nav { flex-wrap: nowrap; gap: 8px; padding-top: 10px; padding-bottom: 10px; position: static; }
+  .site-header { position: sticky; }
   .brand { font-size: 1.35rem; margin-right: auto; }
-  .menu-toggle { display: inline-flex; order: 3; }
-  .theme-switch { order: 2; }
-  .theme-switch button { width: 28px; height: 28px; }
-  .js .nav nav { display: none; position: absolute; top: 100%; left: -18px; right: -18px; margin: 0; width: auto; flex-direction: column; gap: 0; background: var(--card); border-bottom: 1px solid var(--line); box-shadow: 0 16px 30px rgba(0,0,0,.25); }
-  .js .nav-open nav { display: flex; }
-  .nav nav a { padding: 14px 22px; border-top: 1px solid var(--line); font-size: 1.05rem; color: var(--text); }
+  .menu-toggle { display: inline-flex; }
+  .js .nav nav { display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0; width: auto; flex-direction: column; align-items: stretch; gap: 0; background: var(--card); border-bottom: 1px solid var(--line); box-shadow: 0 24px 40px rgba(0,0,0,.4); max-height: calc(100vh - 64px); overflow-y: auto; }
+  .js .nav-open nav { display: flex; animation: menuIn .22s ease both; }
+  .nav nav > a { padding: 16px 22px; border-top: 1px solid var(--line); font-size: 1.1rem; font-weight: 600; color: var(--text); }
+  .nav nav > a:active, .nav nav > a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); }
+  .nav-extra { justify-content: space-between; padding: 14px 22px 18px; border-top: 1px solid var(--line); }
+  .lang-switch { height: 38px; padding: 0 16px; }
+  .theme-switch button { width: 34px; height: 34px; }
+  .menu-toggle[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 
   /* Hero compacto e com botões em largura total */
   .hero, .hero-split { text-align: left; }

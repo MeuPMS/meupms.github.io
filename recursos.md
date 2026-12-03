@@ -3,6 +3,7 @@ layout: default
 title: Recursos
 permalink: /recursos/
 description: "Módulos do MeuPMS: reservas, mapa de ocupação, tarifas, financeiro, hóspedes e integrações."
+alt_url: /en/features/
 ---
 
 <section class="hero">

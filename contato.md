@@ -2,6 +2,7 @@
 layout: default
 title: Contato
 permalink: /contato/
+alt_url: /en/contact/
 description: "Fale com a equipe do MeuPMS pelo formulário ou pelo WhatsApp (35) 99114-9225."
 ---
 
@@ -11,7 +12,7 @@ description: "Fale com a equipe do MeuPMS pelo formulário ou pelo WhatsApp (35)
 </section>
 
 <div class="contact-grid">
-  <form class="contact-form reveal" id="contact-form" data-wa="{{ site.data.site.whatsapp }}" novalidate>
+  <form class="contact-form reveal" id="contact-form" data-wa="{{ site.data.site.whatsapp }}" data-intro="Olá! Vim pelo site do MeuPMS." data-l-name="Nome" data-l-hotel="Hotel/pousada" data-l-phone="Telefone" data-l-subject="Assunto" novalidate>
     <label for="cf-nome">Seu nome</label>
     <input id="cf-nome" name="nome" type="text" autocomplete="name" required>
 

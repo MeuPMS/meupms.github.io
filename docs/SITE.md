@@ -1,0 +1,56 @@
+# Como o site funciona
+
+## Stack
+- **Jekyll** (versão do `github-pages`), sem tema remoto: layout próprio.
+- **Sem frameworks**: um CSS (`assets/css/style.css`) e um JS pequeno (`assets/js/main.js`).
+- Plugins: `jekyll-seo-tag` e `jekyll-sitemap`.
+- Publicação: GitHub Pages, "Deploy from branch: main", repositório `MeuPMS/meupms.github.io`. Domínio próprio `meupms.com.br` (arquivo `CNAME`) com HTTPS obrigatório.
+
+## Rodar localmente
+```
+bundle install
+bundle exec jekyll serve      # http://localhost:4000
+bundle exec jekyll build      # gera _site/
+bash scripts/medir-desempenho.sh   # mede as páginas (ver DESEMPENHO.md)
+```
+
+## Estrutura
+```
+_config.yml            configuração (título, plugins, defaults de idioma, exclude)
+_layouts/default.html  layout único (head, SEO, hreflang, JSON-LD, header, footer, scripts)
+_includes/             header, footer (com banner de cookies), cta, plans, brand (logo), icon, jsonld
+_data/                 site.yml (contato), t.yml (textos de interface pt/en), features*.yml, pricing*.yml
+assets/css, js, img    estilos, script, imagens
+en/                    páginas em inglês
+docs/  scripts/        documentação e ferramentas (não publicadas)
+```
+
+## Páginas
+| Português | Inglês | Arquivo |
+|---|---|---|
+| `/` | `/en/` | `index.md`, `en/index.md` |
+| `/recursos/` | `/en/features/` | `recursos.md`, `en/features.md` |
+| `/planos/` | `/en/plans/` | `planos.md`, `en/plans.md` |
+| `/hotel-dos-nobres/` | `/en/hotel/` | `hotel-dos-nobres.md`, `en/hotel.md` |
+| `/sobre/` | `/en/about/` | `sobre.md`, `en/about.md` |
+| `/contato/` | `/en/contact/` | `contato.md`, `en/contact.md` |
+| `/privacidade/` | `/en/privacy/` | `privacidade.md`, `en/privacy.md` |
+| `/404.html` | (só em português) | `404.md` |
+
+## Dados editáveis
+- `_data/site.yml`: `whatsapp` (só dígitos com DDI, hoje `5535991149225`), `phone_display` (`(35) 99114-9225`), `email` (vazio: some das telas até ser preenchido) e `hotel_url`.
+- `_data/features.yml` / `features_en.yml`: módulos mostrados na home e em Recursos.
+- `_data/pricing.yml` / `pricing_en.yml`: planos (ver [PRECOS.md](PRECOS.md)).
+- `_data/t.yml`: textos de menu, rodapé, cookies e chamada de contato, em `pt` e `en`.
+
+## Recursos do site
+- **Tema claro/escuro/sistema**: três botões no menu (monitor, sol, lua). A escolha fica no `localStorage` (`theme`). Um script no `<head>` aplica o tema antes de renderizar (sem piscar). Variáveis de cor em `:root` (claro) e `:root[data-theme="dark"]` (escuro, quase-preto `#0a0a0b`).
+- **Menu mobile**: no celular o cabeçalho tem só o logo e o botão hambúrguer; links, idioma e tema ficam em um painel que abre sob o cabeçalho (fecha com Esc, clique fora ou ao escolher um link). Sem JavaScript, os links aparecem normalmente.
+- **Banner de cookies**: "Você decide o que compartilha" com Aceitar todos, Recusar e Personalizar (Essenciais, Análise, Marketing). Escolha salva em `localStorage` (`cookie-consent`); reabre em "Preferências de cookies" no rodapé. Hoje o site não usa análise nem marketing (ver `privacidade.md`).
+- **Formulário de contato**: nome, hotel, telefone, assunto e mensagem. Ao enviar, abre o WhatsApp (`wa.me`) com a mensagem pronta para o número de `site.yml`. Nenhum dado é guardado nem enviado a terceiros. Os rótulos da mensagem vêm de atributos `data-*` do formulário (um por idioma).
+- **Animações** (só `transform` e `opacity`; desligam com `prefers-reduced-motion`): entrada ao rolar (`.reveal` + `IntersectionObserver`), imagem principal flutuando, barras do mapa de ocupação crescendo, sino do logo tocando, brilho no plano fundador, hover em cards e botões.
+- **Seletor de idioma** (PT/EN) no menu, usando `alt_url` de cada página.
+- **Rodapé** em colunas: logo e frase, Site, Contato (inclui WhatsApp), Legal; barra com copyright.
+
+## Publicar
+Commit e push na `main`. O GitHub Pages gera o site em 1 a 2 minutos. Status: `gh api repos/MeuPMS/meupms.github.io/pages`.

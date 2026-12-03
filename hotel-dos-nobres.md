@@ -3,6 +3,7 @@ layout: default
 title: Hotel dos Nobres
 permalink: /hotel-dos-nobres/
 description: O Hotel dos Nobres, em Poços de Caldas (MG), é o caso real em que o MeuPMS é usado e desenvolvido.
+alt_url: /en/hotel/
 ---
 
 <section class="hero hero-split">

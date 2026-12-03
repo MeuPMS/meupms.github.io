@@ -1,18 +1,23 @@
+{% assign l = page.lang | default: "pt" %}{% assign t = site.data.t[l] %}
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
+    <a class="brand" href="{{ t.u_home | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
     <nav id="site-nav">
-      <a href="{{ '/recursos/' | relative_url }}">Recursos</a>
-      <a href="{{ '/planos/' | relative_url }}">Planos</a>
-      <a href="{{ '/hotel-dos-nobres/' | relative_url }}">Hotel dos Nobres</a>
-      <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
-      <a href="{{ '/contato/' | relative_url }}">Contato</a>
+      <a href="{{ t.u_features | relative_url }}">{{ t.nav_features }}</a>
+      <a href="{{ t.u_plans | relative_url }}">{{ t.nav_plans }}</a>
+      <a href="{{ t.u_hotel | relative_url }}">{{ t.nav_hotel }}</a>
+      <a href="{{ t.u_about | relative_url }}">{{ t.nav_about }}</a>
+      <a href="{{ t.u_contact | relative_url }}">{{ t.nav_contact }}</a>
+      <div class="nav-extra">
+        {% assign o = "en" %}{% if l == "en" %}{% assign o = "pt" %}{% endif %}
+        <a class="lang-switch" href="{{ page.alt_url | default: site.data.t[o].u_home | relative_url }}" hreflang="{{ site.data.t[o].hreflang }}" lang="{{ o }}" title="{{ t.switch_title }}" aria-label="{{ t.switch_title }}">{{ t.switch_code }}</a>
+        <div class="theme-switch" role="group" aria-label="{{ t.theme_group }}">
+        <button type="button" data-theme-choice="system" title="{{ t.theme_system }}" aria-label="{{ t.theme_system }}">{% include icon.html name="monitor" %}</button>
+        <button type="button" data-theme-choice="light" title="{{ t.theme_light }}" aria-label="{{ t.theme_light }}">{% include icon.html name="sun" %}</button>
+        <button type="button" data-theme-choice="dark" title="{{ t.theme_dark }}" aria-label="{{ t.theme_dark }}">{% include icon.html name="moon" %}</button>
+      </div>
+      </div>
     </nav>
-    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu"><span class="i-open">{% include icon.html name="menu" %}</span><span class="i-close">{% include icon.html name="close" %}</span></button>
-    <div class="theme-switch" role="group" aria-label="Tema">
-      <button type="button" data-theme-choice="system" title="Seguir o sistema" aria-label="Tema do sistema">{% include icon.html name="monitor" %}</button>
-      <button type="button" data-theme-choice="light" title="Modo claro" aria-label="Modo claro">{% include icon.html name="sun" %}</button>
-      <button type="button" data-theme-choice="dark" title="Modo escuro" aria-label="Modo escuro">{% include icon.html name="moon" %}</button>
-    </div>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="{{ t.menu_open }}" data-open="{{ t.menu_open }}" data-close="{{ t.menu_close }}"><span class="i-open">{% include icon.html name="menu" %}</span><span class="i-close">{% include icon.html name="close" %}</span></button>
   </div>
 </header>

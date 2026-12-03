@@ -1,49 +1,50 @@
+{% assign l = page.lang | default: "pt" %}{% assign t = site.data.t[l] %}
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
-      <p>Sistema de gestão hoteleira simples e completo para hotéis e pousadas.</p>
+      <a class="brand" href="{{ t.u_home | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
+      <p>{{ t.footer_tagline }}</p>
     </div>
-    <nav class="footer-col" aria-label="Navegação do rodapé">
-      <h2 class="footer-title">Site</h2>
-      <a href="{{ '/recursos/' | relative_url }}">Recursos</a>
-      <a href="{{ '/planos/' | relative_url }}">Planos</a>
-      <a href="{{ '/hotel-dos-nobres/' | relative_url }}">Hotel dos Nobres</a>
-      <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+    <nav class="footer-col" aria-label="{{ t.footer_nav }}">
+      <h2 class="footer-title">{{ t.col_site }}</h2>
+      <a href="{{ t.u_features | relative_url }}">{{ t.nav_features }}</a>
+      <a href="{{ t.u_plans | relative_url }}">{{ t.nav_plans }}</a>
+      <a href="{{ t.u_hotel | relative_url }}">{{ t.nav_hotel }}</a>
+      <a href="{{ t.u_about | relative_url }}">{{ t.nav_about }}</a>
     </nav>
     <div class="footer-col">
-      <h2 class="footer-title">Contato</h2>
-      <a href="{{ '/contato/' | relative_url }}">Fale conosco</a>
+      <h2 class="footer-title">{{ t.col_contact }}</h2>
+      <a href="{{ t.u_contact | relative_url }}">{{ t.contact_us }}</a>
       {% if site.data.site.whatsapp != "" %}<a href="https://wa.me/{{ site.data.site.whatsapp }}">WhatsApp {{ site.data.site.phone_display }}</a>{% endif %}
       {% if site.data.site.email != "" %}<a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>{% endif %}
     </div>
     <div class="footer-col">
-      <h2 class="footer-title">Legal</h2>
-      <a href="{{ '/privacidade/' | relative_url }}">Privacidade e cookies</a>
-      <a href="#" data-cookie-open>Preferências de cookies</a>
+      <h2 class="footer-title">{{ t.col_legal }}</h2>
+      <a href="{{ t.u_privacy | relative_url }}">{{ t.privacy_cookies }}</a>
+      <a href="#" data-cookie-open>{{ t.cookie_prefs }}</a>
     </div>
   </div>
   <div class="container footer-bottom">
-    <span>&copy; {{ 'now' | date: '%Y' }} MeuPMS. Todos os direitos reservados.</span>
-    <span>Feito em Poços de Caldas, MG</span>
+    <span>&copy; {{ 'now' | date: '%Y' }} MeuPMS. {{ t.rights }}</span>
+    <span>{{ t.made_in }}</span>
   </div>
 </footer>
 
 <div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-title" hidden>
   <div class="cookie-head">
     <span class="icon-box cookie-icon">{% include icon.html name="cookie" %}</span>
-    <h2 id="cookie-title">Você decide o que compartilha.</h2>
+    <h2 id="cookie-title">{{ t.ck_title }}</h2>
   </div>
-  <p>Usamos cookies essenciais para o site funcionar e, com a sua permissão, cookies de análise e marketing para melhorar sua experiência. <a href="{{ '/privacidade/' | relative_url }}">Saiba mais.</a></p>
+  <p>{{ t.ck_text }} <a href="{{ t.u_privacy | relative_url }}">{{ t.ck_more }}</a></p>
   <div class="cookie-custom" id="cookie-custom" hidden>
-    <label><input type="checkbox" checked disabled> Essenciais (sempre ativos)</label>
-    <label><input type="checkbox" id="ck-analytics"> Análise</label>
-    <label><input type="checkbox" id="ck-marketing"> Marketing</label>
-    <button type="button" class="btn" data-cookie="save">Salvar preferências</button>
+    <label><input type="checkbox" checked disabled> {{ t.ck_essential }}</label>
+    <label><input type="checkbox" id="ck-analytics"> {{ t.ck_analytics }}</label>
+    <label><input type="checkbox" id="ck-marketing"> {{ t.ck_marketing }}</label>
+    <button type="button" class="btn" data-cookie="save">{{ t.ck_save }}</button>
   </div>
   <div class="cookie-actions">
-    <button type="button" class="btn" data-cookie="all">Aceitar todos</button>
-    <button type="button" class="btn btn-outline" data-cookie="none">Recusar</button>
-    <button type="button" class="btn btn-outline" data-cookie="custom">Personalizar</button>
+    <button type="button" class="btn" data-cookie="all">{{ t.ck_accept }}</button>
+    <button type="button" class="btn btn-outline" data-cookie="none">{{ t.ck_refuse }}</button>
+    <button type="button" class="btn btn-outline" data-cookie="custom">{{ t.ck_custom }}</button>
   </div>
 </div>
