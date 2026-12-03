@@ -53,4 +53,4 @@ Para testar a versão local: `bundle exec jekyll serve` e trocar a URL por `http
 |---|---|---|---|---|
 | 2026-12-03 | meupms.com.br/ | 99 / 98 / 100 / 100 | 100 / 98 / 100 / 100 | Medido com Lighthouse local (API do PageSpeed sem cota). Pendências: ordem dos títulos, descoberta do LCP e CLS 0,067 no mobile — corrigidas na sequência |
 | 2026-12-03 | build local (home) | 100 / 100 / 100 / 100 | não medido | Após correções (títulos, imagens com dimensões, fetchpriority) e novo layout mobile com menu hambúrguer. CLS 0 |
-
+| 2026-12-03 | build local (home) | 100 / 100 / 100 / 100 | não medido | Após aplicar o novo logo (SVG inline), favicon e imagem de compartilhamento. CLS 0 |
