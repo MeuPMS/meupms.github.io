@@ -1,6 +1,6 @@
 ---
 layout: default
-title: MeuPMS — Sistema de gestão hoteleira
+description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pousadas: reservas, mapa de ocupação, tarifas e financeiro em um só lugar."
 ---
 
 <section class="hero hero-split">

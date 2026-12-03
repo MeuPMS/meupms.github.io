@@ -2,6 +2,16 @@ title: MeuPMS
 tagline: Sistema de gestão hoteleira
 description: "MeuPMS é um sistema de gestão hoteleira (PMS) para pequenos e médios hotéis e pousadas: reservas, mapa de ocupação, financeiro e integrações."
 lang: pt-BR
+locale: pt_BR
+author:
+  name: Fabio Nobre
+image: /assets/img/og-image.png
+logo: /assets/img/og-image.png
+
+# Google Search Console (verificação por meta tag). Preencha só se verificar por HTML tag.
+# Não é necessário para propriedade de domínio (DNS).
+# webmaster_verifications:
+#   google: "CODIGO-AQUI"
 url: "https://meupms.github.io"
 baseurl: ""
 
@@ -14,3 +24,10 @@ exclude:
   - Gemfile.lock
   - README.md
   - vendor
+  - docs
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-image.png

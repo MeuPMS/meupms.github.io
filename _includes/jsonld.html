@@ -1,0 +1,14 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MeuPMS",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "pt-BR",
+  "description": {{ site.description | jsonify }},
+  "url": {{ site.url | append: site.baseurl | append: "/" | jsonify }},
+  "image": {{ "/assets/img/og-image.png" | absolute_url | jsonify }},
+  "author": { "@type": "Person", "name": "Fabio Nobre" }
+}
+</script>
