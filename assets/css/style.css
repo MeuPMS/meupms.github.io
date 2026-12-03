@@ -42,7 +42,7 @@ main.container { padding-bottom: 80px; }
 .logo { display: inline-flex; align-items: center; }
 .logo-ico { height: 1em; width: auto; margin-right: .22em; color: var(--text); flex: none; }
 .brand .logo-ico { height: 1.25em; }
-h1 .logo-ico { height: .95em; }
+h1 .logo-ico { display: none; }
 
 .site-header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: var(--header-bg); border-bottom: 1px solid var(--line); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
