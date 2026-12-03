@@ -1,20 +1,24 @@
 - title: Reservas
+  icon: calendar
   summary: Controle de reservas, check-in e check-out em um só lugar.
   items:
     - Painel do dia com check-ins e check-outs
     - Lista, criação e edição de reservas
     - Consulta de disponibilidade
 - title: Mapa de ocupação
+  icon: map
   summary: Visão rápida da ocupação e do status de cada acomodação.
   items:
     - Calendário de ocupação por acomodação
     - Cadastro de quartos, camas e unidades
 - title: Tarifas
+  icon: tag
   summary: Tarifário com restrições para você controlar preços e regras de venda.
   items:
     - Tabelas de tarifas
     - Restrições por período
 - title: Financeiro
+  icon: wallet
   summary: Recebimentos e cobranças integrados à reserva.
   items:
     - PIX via Sicoob
@@ -22,11 +26,13 @@
     - Meios de pagamento, taxas e recebimentos
     - NFS-e
 - title: Hóspedes e avaliações
+  icon: users
   summary: Cadastro de hóspedes e acompanhamento de avaliações.
   items:
     - Cadastro de hóspedes e responsáveis
     - Avaliações (reviews)
 - title: Integrações
+  icon: plug
   summary: Menos digitação e mais conformidade.
   items:
     - FNRH (Ficha Nacional de Registro de Hóspedes)

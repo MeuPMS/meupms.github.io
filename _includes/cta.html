@@ -3,13 +3,13 @@
   <p>Fale com a gente e veja como o sistema pode simplificar a rotina do seu hotel.</p>
   <p class="actions">
     {% if site.data.site.whatsapp != "" %}
-    <a class="btn" href="https://wa.me/{{ site.data.site.whatsapp }}?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20MeuPMS">WhatsApp</a>
+    <a class="btn" href="https://wa.me/{{ site.data.site.whatsapp }}?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20MeuPMS">{% include icon.html name="whatsapp" %} WhatsApp</a>
     {% endif %}
     {% if site.data.site.email != "" %}
-    <a class="btn btn-outline" href="mailto:{{ site.data.site.email }}">E-mail</a>
+    <a class="btn btn-outline" href="mailto:{{ site.data.site.email }}">{% include icon.html name="mail" %} E-mail</a>
     {% endif %}
     {% if site.data.site.whatsapp == "" and site.data.site.email == "" %}
-    <a class="btn btn-outline" href="{{ site.data.site.github }}">Ver no GitHub</a>
+    <a class="btn btn-outline" href="{{ site.data.site.github }}">{% include icon.html name="code" %} Ver no GitHub</a>
     {% endif %}
   </p>
 </section>

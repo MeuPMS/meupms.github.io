@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Ilustração de um hotel">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3a5f"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#sky)"/>
+  <g fill="#e2e8f0" opacity=".8"><circle cx="70" cy="50" r="2"/><circle cx="170" cy="80" r="1.5"/><circle cx="520" cy="46" r="2"/><circle cx="590" cy="100" r="1.5"/><circle cx="380" cy="30" r="1.5"/></g>
+  <circle cx="540" cy="70" r="26" fill="#fde68a"/>
+  <rect x="0" y="300" width="640" height="60" fill="#0b1220"/>
+  <rect x="190" y="90" width="260" height="210" rx="6" fill="#1e293b" stroke="#334155"/>
+  <rect x="170" y="70" width="300" height="28" rx="4" fill="#334155"/>
+  <g fill="#fbbf24">
+    <rect x="212" y="116" width="34" height="34" rx="3"/><rect x="302" y="116" width="34" height="34" rx="3" fill="#475569"/><rect x="392" y="116" width="34" height="34" rx="3"/>
+    <rect x="212" y="170" width="34" height="34" rx="3" fill="#475569"/><rect x="302" y="170" width="34" height="34" rx="3"/><rect x="392" y="170" width="34" height="34" rx="3" fill="#475569"/>
+    <rect x="212" y="224" width="34" height="34" rx="3"/><rect x="392" y="224" width="34" height="34" rx="3"/>
+  </g>
+  <rect x="290" y="236" width="60" height="64" rx="4" fill="#38bdf8"/>
+  <rect x="319" y="236" width="2" height="64" fill="#0f172a"/>
+  <text x="320" y="88" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#e2e8f0">HOTEL</text>
+  <g fill="#14532d"><circle cx="130" cy="290" r="26"/><circle cx="510" cy="290" r="26"/></g>
+  <g fill="#78350f"><rect x="127" y="290" width="6" height="14"/><rect x="507" y="290" width="6" height="14"/></g>
+</svg>
