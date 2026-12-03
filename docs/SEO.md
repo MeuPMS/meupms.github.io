@@ -14,7 +14,7 @@ Documentação de como o site é otimizado para buscadores. Atualize este arquiv
 | Sitemap | plugin `jekyll-sitemap` → `/sitemap.xml` | A página 404 fica fora (`sitemap: false`) |
 | robots.txt | gerado pelo `jekyll-sitemap` → `/robots.txt` | Já aponta para o sitemap |
 | Favicon | `assets/img/favicon.svg` | |
-| Páginas | `index.md`, `recursos.md`, `hotel-dos-nobres.md`, `sobre.md`, `contato.md`, `privacidade.md` | Cada uma tem `title` e `description` próprios |
+| Páginas | `index.md`, `recursos.md`, `hotel-dos-nobres.md`, `sobre.md`, `contato.md`, `privacidade.md`, `planos.md` | Cada uma tem `title` e `description` próprios |
 
 ## Regras para novas páginas
 

@@ -27,7 +27,7 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
 
 <div class="grid">
 {% for f in site.data.features %}
-  <div class="card"><span class="icon-box">{% include icon.html name=f.icon %}</span><h3>{{ f.title }}</h3><p>{{ f.summary }}</p></div>
+  <div class="card reveal" style="--d:{{ forloop.index0 | times: 80 }}ms"><span class="icon-box">{% include icon.html name=f.icon %}</span><h3>{{ f.title }}</h3><p>{{ f.summary }}</p></div>
 {% endfor %}
 </div>
 
@@ -39,6 +39,16 @@ description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pou
     <p><a class="btn btn-outline" href="{{ '/hotel-dos-nobres/' | relative_url }}">Ver o caso</a></p>
   </div>
 </section>
+
+<h2 class="section-title">Veja o sistema</h2>
+<div class="gallery">
+  <figure class="reveal"><img src="{{ '/assets/img/ilustracao-painel.svg' | relative_url }}" width="640" height="400" loading="lazy" alt="Painel do dia"><figcaption>Painel do dia</figcaption></figure>
+  <figure class="reveal" style="--d:120ms"><img src="{{ '/assets/img/ilustracao-financeiro.svg' | relative_url }}" width="640" height="400" loading="lazy" alt="Financeiro"><figcaption>Financeiro</figcaption></figure>
+  <figure class="reveal" style="--d:240ms"><img src="{{ '/assets/img/ilustracao-tarifas.svg' | relative_url }}" width="640" height="400" loading="lazy" alt="Tarifas"><figcaption>Tarifas</figcaption></figure>
+</div>
+
+<h2 class="section-title">Planos</h2>
+{% include plans.html %}
 
 <h2 class="section-title">O que é um PMS?</h2>
 <p class="lead" style="margin:0 auto 12px;text-align:center">PMS (Property Management System) é o sistema de gestão hoteleira: reúne reservas, ocupação, tarifas, hóspedes e financeiro de hotéis e pousadas em um só lugar, no lugar de planilhas e controles soltos.</p>

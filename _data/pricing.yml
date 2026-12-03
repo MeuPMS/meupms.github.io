@@ -1,0 +1,18 @@
+- name: Gratuito
+  price: "R$ 0"
+  period: ""
+  highlight: false
+  description: Para começar a usar o MeuPMS sem custo.
+  items:
+    - Uso gratuito
+    - Pode conter anúncios
+  cta: Quero o plano gratuito
+- name: Fundador
+  price: "R$ 100"
+  period: "/mês"
+  highlight: true
+  badge: Plano fundador
+  description: Para quem entra primeiro e ajuda a construir o MeuPMS.
+  items:
+    - Plano fundador, para os primeiros clientes
+  cta: Quero ser fundador

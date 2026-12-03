@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ilustração do mapa de ocupação do MeuPMS">
-  <defs>
+  <style>@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.b{transform-box:fill-box;transform-origin:left center;animation:grow .7s cubic-bezier(.2,.7,.2,1) both}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style><defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
     <filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#38bdf8" flood-opacity=".25"/></filter>
   </defs>
@@ -18,13 +18,13 @@
     <path d="M130 100h470M130 150h470M130 200h470M130 250h470M130 300h470M130 350h470"/>
     <path d="M130 100v250M195 100v250M260 100v250M325 100v250M390 100v250M455 100v250M520 100v250M585 100v250"/>
   </g>
-  <rect x="136" y="108" width="122" height="34" rx="8" fill="#38bdf8"/>
-  <rect x="332" y="108" width="190" height="34" rx="8" fill="#818cf8"/>
-  <rect x="201" y="158" width="188" height="34" rx="8" fill="#34d399"/>
-  <rect x="461" y="158" width="118" height="34" rx="8" fill="#38bdf8"/>
-  <rect x="136" y="208" width="58" height="34" rx="8" fill="#fbbf24"/>
-  <rect x="266" y="208" width="252" height="34" rx="8" fill="#38bdf8"/>
-  <rect x="331" y="258" width="124" height="34" rx="8" fill="#818cf8"/>
-  <rect x="136" y="308" width="186" height="34" rx="8" fill="#34d399"/>
-  <rect x="461" y="308" width="118" height="34" rx="8" fill="#fbbf24"/>
+  <rect class="b" style="animation-delay:0.15s" x="136" y="108" width="122" height="34" rx="8" fill="#38bdf8"/>
+  <rect class="b" style="animation-delay:0.27s" x="332" y="108" width="190" height="34" rx="8" fill="#818cf8"/>
+  <rect class="b" style="animation-delay:0.39s" x="201" y="158" width="188" height="34" rx="8" fill="#34d399"/>
+  <rect class="b" style="animation-delay:0.51s" x="461" y="158" width="118" height="34" rx="8" fill="#38bdf8"/>
+  <rect class="b" style="animation-delay:0.63s" x="136" y="208" width="58" height="34" rx="8" fill="#fbbf24"/>
+  <rect class="b" style="animation-delay:0.75s" x="266" y="208" width="252" height="34" rx="8" fill="#38bdf8"/>
+  <rect class="b" style="animation-delay:0.87s" x="331" y="258" width="124" height="34" rx="8" fill="#818cf8"/>
+  <rect class="b" style="animation-delay:0.99s" x="136" y="308" width="186" height="34" rx="8" fill="#34d399"/>
+  <rect class="b" style="animation-delay:1.11s" x="461" y="308" width="118" height="34" rx="8" fill="#fbbf24"/>
 </svg>
