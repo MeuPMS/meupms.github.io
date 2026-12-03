@@ -108,6 +108,24 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 .plan-items li::before { content: "✓"; position: absolute; left: 4px; color: var(--accent); font-weight: 700; }
 .plan .btn { margin-top: auto; justify-content: center; width: 100%; }
 
+.contact-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; margin-top: 12px; }
+.contact-form { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+.contact-form label { display: block; font-weight: 600; font-size: .92rem; margin: 14px 0 6px; }
+.contact-form label:first-child { margin-top: 0; }
+.contact-form input, .contact-form select, .contact-form textarea { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.contact-form textarea { resize: vertical; }
+.contact-form .btn { margin: 18px 0 0; }
+.form-error { color: #dc2626; font-weight: 600; margin: 12px 0 0; }
+:root[data-theme="dark"] .form-error { color: #f87171; }
+.form-note { color: var(--muted); font-size: .85rem; margin: 12px 0 0; }
+.contact-side { display: grid; gap: 14px; }
+.contact-card { display: flex; align-items: center; gap: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; color: var(--text); text-decoration: none; transition: transform .2s, border-color .2s, box-shadow .2s; }
+.contact-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--shadow); }
+.contact-card .icon-box { margin: 0; flex: none; }
+.contact-card span:last-child { color: var(--muted); }
+.contact-card strong { color: var(--text); }
+
 .faq details { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px 18px; margin-bottom: 10px; }
 .faq summary { cursor: pointer; font-weight: 600; }
 .faq details p { color: var(--muted); margin: 10px 0 0; }
@@ -189,6 +207,8 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
   html { scroll-behavior: auto; }
 }
 @media (max-width: 760px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-form { padding: 20px; }
   .feature-row { grid-template-columns: 1fr; gap: 18px; margin: 36px 0; }
   .feature-row.rev .fr-img { order: 0; }
 }

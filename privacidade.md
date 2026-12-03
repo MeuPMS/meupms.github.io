@@ -16,6 +16,10 @@ description: "Como o site do MeuPMS usa cookies e armazenamento local."
 
 Você pode mudar a escolha a qualquer momento em "Preferências de cookies", no rodapé.
 
+## Formulário de contato
+
+O formulário da página de contato não envia seus dados para o nosso servidor nem os guarda. Ao enviar, o site abre o WhatsApp com a sua mensagem pronta (nome, telefone, hotel e texto) e só você decide enviá-la. Depois disso, o tratamento passa a seguir as regras do WhatsApp.
+
 ## Contato
 
 Dúvidas sobre privacidade? Fale pela página de [contato]({{ '/contato/' | relative_url }}).

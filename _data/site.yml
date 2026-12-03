@@ -1,5 +1,5 @@
-# TODO: preencher antes de publicar
-# whatsapp: somente dígitos com DDI e DDD, ex.: 5535999999999
-whatsapp: ""
+# WhatsApp: somente dígitos, com DDI e DDD
+whatsapp: "5535991149225"
+phone_display: "(35) 99114-9225"
 email: ""
 hotel_url: "https://hoteldosnobres.tur.br"

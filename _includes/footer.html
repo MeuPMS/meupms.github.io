@@ -14,7 +14,7 @@
     <div class="footer-col">
       <h2 class="footer-title">Contato</h2>
       <a href="{{ '/contato/' | relative_url }}">Fale conosco</a>
-      {% if site.data.site.whatsapp != "" %}<a href="https://wa.me/{{ site.data.site.whatsapp }}">WhatsApp</a>{% endif %}
+      {% if site.data.site.whatsapp != "" %}<a href="https://wa.me/{{ site.data.site.whatsapp }}">WhatsApp {{ site.data.site.phone_display }}</a>{% endif %}
       {% if site.data.site.email != "" %}<a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>{% endif %}
     </div>
     <div class="footer-col">

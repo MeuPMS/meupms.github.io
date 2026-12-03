@@ -47,6 +47,24 @@
     items.forEach(function (el) { io.observe(el); });
   } else { items.forEach(function (el) { el.classList.add("in"); }); }
 
+  /* ---------- Formulário de contato (abre o WhatsApp) ---------- */
+  var form = document.getElementById("contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = form.elements, erro = document.getElementById("cf-erro");
+      var nome = f.nome.value.trim(), fone = f.fone.value.trim();
+      if (!nome || fone.replace(/\D/g, "").length < 10) { erro.hidden = false; (nome ? f.fone : f.nome).focus(); return; }
+      erro.hidden = true;
+      var linhas = ["Olá! Vim pelo site do MeuPMS.", "", "Nome: " + nome];
+      if (f.hotel.value.trim()) linhas.push("Hotel/pousada: " + f.hotel.value.trim());
+      linhas.push("Telefone: " + fone, "Assunto: " + f.assunto.value);
+      if (f.msg.value.trim()) linhas.push("", f.msg.value.trim());
+      var num = form.getAttribute("data-wa") || "";
+      window.open("https://wa.me/" + num + "?text=" + encodeURIComponent(linhas.join("\n")), "_blank", "noopener");
+    });
+  }
+
   /* ---------- Consentimento de cookies ---------- */
   var box = document.getElementById("cookie");
   if (!box) return;
