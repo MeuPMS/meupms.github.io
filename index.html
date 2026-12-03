@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeuPMS — Sistema de gestão hoteleira</title>
+  <meta name="description" content="MeuPMS: sistema de gestão hoteleira para pequenos e médios hotéis.">
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 80px 24px 60px; text-align: center; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); letter-spacing: -0.02em; }
+    h1 span { color: var(--accent); }
+    header p { color: var(--muted); font-size: 1.2rem; max-width: 640px; margin: 16px auto 0; }
+    main { max-width: 1000px; margin: 0 auto; padding: 0 24px 80px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border-radius: 12px; padding: 24px; }
+    .card h3 { margin-bottom: 8px; color: var(--accent); }
+    .card p { color: var(--muted); }
+    footer { text-align: center; color: var(--muted); padding: 32px 24px; border-top: 1px solid var(--card); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu<span>PMS</span></h1>
+    <p>Sistema de gestão hoteleira simples e completo para pequenos e médios hotéis.</p>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card"><h3>Reservas</h3><p>Controle de reservas, check-in e check-out em um só lugar.</p></div>
+      <div class="card"><h3>Mapa de quartos</h3><p>Visão rápida da ocupação e do status de cada quarto.</p></div>
+      <div class="card"><h3>Canais de venda</h3><p>Integração com os principais canais de distribuição.</p></div>
+      <div class="card"><h3>Comunicação</h3><p>Mensagens para hóspedes via WhatsApp.</p></div>
+    </div>
+  </main>
+  <footer>&copy; <span id="ano"></span> MeuPMS</footer>
+  <script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+</body>
+</html>
