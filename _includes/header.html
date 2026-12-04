@@ -3,10 +3,10 @@
   <div class="container nav">
     <a class="brand" href="{{ t.u_home | relative_url }}" aria-label="MeuPMS">{% include brand.html %}</a>
     <nav id="site-nav">
-      <a href="{{ t.u_features | relative_url }}">{{ t.nav_features }}</a>
-      <a href="{{ t.u_plans | relative_url }}">{{ t.nav_plans }}</a>
-      <a href="{{ t.u_hotel | relative_url }}">{{ t.nav_hotel }}</a>
       <a href="{{ t.u_about | relative_url }}">{{ t.nav_about }}</a>
+      <a href="{{ t.u_features | relative_url }}">{{ t.nav_features }}</a>
+      <a href="{{ t.u_hotel | relative_url }}">{{ t.nav_hotel }}</a>
+      <a href="{{ t.u_plans | relative_url }}">{{ t.nav_plans }}</a>
       <a href="{{ t.u_contact | relative_url }}">{{ t.nav_contact }}</a>
       <div class="nav-extra">
         {% assign o = "en" %}{% if l == "en" %}{% assign o = "pt" %}{% endif %}

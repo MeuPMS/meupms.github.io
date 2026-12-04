@@ -11,8 +11,8 @@ pt:
   u_contact: /contato/
   u_privacy: /privacidade/
   nav_features: Recursos
-  nav_plans: Planos
-  nav_hotel: Hotel dos Nobres
+  nav_plans: Preços e Planos
+  nav_hotel: Casos de sucesso
   nav_about: Sobre
   nav_contact: Contato
   theme_group: Tema
@@ -61,8 +61,8 @@ en:
   u_contact: /en/contact/
   u_privacy: /en/privacy/
   nav_features: Features
-  nav_plans: Plans
-  nav_hotel: Hotel dos Nobres
+  nav_plans: Pricing & Plans
+  nav_hotel: Success stories
   nav_about: About
   nav_contact: Contact
   theme_group: Theme
