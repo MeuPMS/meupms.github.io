@@ -10,6 +10,7 @@ pt:
   u_about: /sobre/
   u_contact: /contato/
   u_privacy: /privacidade/
+  u_terms: /termos/
   nav_features: Recursos
   nav_plans: Preços e Planos
   nav_hotel: Casos de sucesso
@@ -31,6 +32,8 @@ pt:
   col_legal: Legal
   contact_us: Fale conosco
   privacy_cookies: Privacidade e cookies
+  terms: Termos de uso
+  signin: Iniciar sessão
   cookie_prefs: Preferências de cookies
   rights: Todos os direitos reservados.
   made_in: Feito em Poços de Caldas, MG
@@ -60,6 +63,7 @@ en:
   u_about: /en/about/
   u_contact: /en/contact/
   u_privacy: /en/privacy/
+  u_terms: /en/terms/
   nav_features: Features
   nav_plans: Pricing & Plans
   nav_hotel: Success stories
@@ -81,6 +85,8 @@ en:
   col_legal: Legal
   contact_us: Contact us
   privacy_cookies: Privacy and cookies
+  terms: Terms of use
+  signin: Sign in
   cookie_prefs: Cookie preferences
   rights: All rights reserved.
   made_in: Made in Poços de Caldas, MG, Brazil

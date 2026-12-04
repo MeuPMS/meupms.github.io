@@ -35,6 +35,7 @@ docs/  scripts/        documentação e ferramentas (não publicadas)
 | `/sobre/` | `/en/about/` | `sobre.md`, `en/about.md` |
 | `/contato/` | `/en/contact/` | `contato.md`, `en/contact.md` |
 | `/privacidade/` | `/en/privacy/` | `privacidade.md`, `en/privacy.md` |
+| `/termos/` | `/en/terms/` | `termos.md`, `en/terms.md` |
 | `/404.html` | (só em português) | `404.md` |
 
 ## Dados editáveis

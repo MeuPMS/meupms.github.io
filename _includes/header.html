@@ -9,6 +9,7 @@
       <a href="{{ t.u_plans | relative_url }}">{{ t.nav_plans }}</a>
       <a href="{{ t.u_contact | relative_url }}">{{ t.nav_contact }}</a>
       <div class="nav-extra">
+        <a class="signin" href="{{ site.data.site.login_url | default: t.u_contact | relative_url }}">{% include icon.html name="login" %}<span>{{ t.signin }}</span></a>
         {% assign o = "en" %}{% if l == "en" %}{% assign o = "pt" %}{% endif %}
         <a class="lang-switch" href="{{ page.alt_url | default: site.data.t[o].u_home | relative_url }}" hreflang="{{ site.data.t[o].hreflang }}" lang="{{ o }}" title="{{ t.switch_title }}" aria-label="{{ t.switch_title }}">{{ t.switch_code }}</a>
         <div class="theme-switch" role="group" aria-label="{{ t.theme_group }}">
