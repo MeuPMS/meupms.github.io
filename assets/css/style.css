@@ -53,9 +53,10 @@ h1 .logo-ico { display: none; }
 
 .nav-extra { display: flex; align-items: center; gap: 12px; }
 .lang-switch { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: .85rem; font-weight: 700; text-decoration: none; }
-.signin { display: inline-flex; align-items: center; gap: 6px; height: 36px; color: var(--text); font-size: .9rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
-.signin .icon { width: 16px; height: 16px; }
-.signin:hover { color: var(--accent); }
+.signin { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 999px; background: linear-gradient(135deg, var(--accent), var(--accent2)); background-size: 160% 100%; color: var(--on-accent); font-size: .88rem; font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform .15s, box-shadow .15s, background-position .3s; }
+.signin .icon { width: 16px; height: 16px; stroke-width: 2; }
+.signin:hover { transform: translateY(-1px); box-shadow: var(--shadow); background-position: 100% 0; }
+.signin:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .lang-switch:hover { border-color: var(--accent); color: var(--accent); }
 
 .theme-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
@@ -236,6 +237,7 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
   .nav nav > a:active, .nav nav > a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); }
   .nav-extra { justify-content: space-between; padding: 14px 22px 18px; border-top: 1px solid var(--line); }
   .lang-switch { height: 38px; padding: 0 16px; }
+  .signin { height: 38px; padding: 0 18px; }
   .theme-switch button { width: 34px; height: 34px; }
   .menu-toggle[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 
