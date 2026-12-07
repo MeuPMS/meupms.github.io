@@ -39,7 +39,7 @@ docs/  scripts/        documentação e ferramentas (não publicadas)
 | `/404.html` | (só em português) | `404.md` |
 
 ## Dados editáveis
-- `_data/site.yml`: `whatsapp` (só dígitos com DDI, hoje `5535991149225`), `phone_display` (`(35) 99114-9225`), `email` (vazio: some das telas até ser preenchido) e `hotel_url`.
+- `_data/site.yml`: `whatsapp` (só dígitos com DDI, hoje `5535991149225`), `phone_display` (`(35) 99114-9225`), `email` (hoje `contato@meupms.com.br`; se ficar vazio, some das telas), `login_url` (botão Iniciar sessão) e `hotel_url`.
 - `_data/features.yml` / `features_en.yml`: módulos mostrados na home e em Recursos.
 - `_data/pricing.yml` / `pricing_en.yml`: planos (ver [PRECOS.md](PRECOS.md)).
 - `_data/t.yml`: textos de menu, rodapé, cookies e chamada de contato, em `pt` e `en`.
