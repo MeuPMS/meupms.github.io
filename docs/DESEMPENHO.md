@@ -47,4 +47,6 @@ Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros
 
 | 2026-12-03 | script, 14 páginas (pt e en) x 2 temas = 28 medições | **100 / 100 / 100 / 100 em todas**; LCP 0,9 a 1,5 s; CLS 0 | Após versão em inglês, tema quase-preto e novo menu mobile |
 
+| 2026-12-07 | script, home, en/ e planos, 2 temas | 97 a 100 / 100 / 100 / 100; LCP 0,8 a 1,1 s; CLS 0 | Após Google Analytics (gtag async), CSS embutido no `<head>` (sem requisição bloqueante) e `main.js` com `defer` no `<head>`. Oscilação de 1 a 3 pontos vem do "Max Potential FID" (script do GA); variou entre execuções |
+
 Registrar aqui as próximas medições.

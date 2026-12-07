@@ -22,7 +22,8 @@
     })();
   </script>
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <style>{% include style.css %}</style>
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
   {% seo %}
   {% if page.alt_url %}<link rel="alternate" hreflang="{% if l == "en" %}en{% else %}pt-BR{% endif %}" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="{% if l == "en" %}pt-BR{% else %}en{% endif %}" href="{{ page.alt_url | absolute_url }}">
@@ -35,6 +36,5 @@
     {{ content }}
   </main>
   {% include footer.html %}
-  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

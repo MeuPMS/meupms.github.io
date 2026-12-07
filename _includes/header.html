@@ -19,6 +19,7 @@
       </div>
       </div>
     </nav>
+    <a class="signin signin-mobile" href="{{ site.data.site.login_url | default: t.u_contact | relative_url }}">{% include icon.html name="login" %}<span>{{ t.signin }}</span></a>
     <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="{{ t.menu_open }}" data-open="{{ t.menu_open }}" data-close="{{ t.menu_close }}"><span class="i-open">{% include icon.html name="menu" %}</span><span class="i-close">{% include icon.html name="close" %}</span></button>
   </div>
 </header>

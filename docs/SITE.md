@@ -2,7 +2,7 @@
 
 ## Stack
 - **Jekyll** (versão do `github-pages`), sem tema remoto: layout próprio.
-- **Sem frameworks**: um CSS (`assets/css/style.css`) e um JS pequeno (`assets/js/main.js`).
+- **Sem frameworks**: um CSS (`_includes/style.css`, embutido no `<head>` de cada página para não bloquear a renderização) e um JS pequeno (`assets/js/main.js`).
 - Plugins: `jekyll-seo-tag` e `jekyll-sitemap`.
 - Publicação: GitHub Pages, "Deploy from branch: main", repositório `MeuPMS/meupms.github.io`. Domínio próprio `meupms.com.br` (arquivo `CNAME`) com HTTPS obrigatório.
 

@@ -55,6 +55,7 @@ h1 .logo-ico { display: none; }
 .lang-switch { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: .85rem; font-weight: 700; text-decoration: none; }
 .signin { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 999px; background: linear-gradient(135deg, var(--accent), var(--accent2)); background-size: 160% 100%; color: var(--on-accent); font-size: .88rem; font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform .15s, box-shadow .15s, background-position .3s; }
 .signin .icon { width: 16px; height: 16px; stroke-width: 2; }
+.signin-mobile { display: none; }
 .signin:hover { transform: translateY(-1px); box-shadow: var(--shadow); background-position: 100% 0; }
 .signin:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .lang-switch:hover { border-color: var(--accent); color: var(--accent); }
@@ -230,14 +231,16 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
   .nav { flex-wrap: nowrap; gap: 8px; padding-top: 10px; padding-bottom: 10px; position: static; }
   .site-header { position: sticky; }
   .brand { font-size: 1.35rem; margin-right: auto; }
-  .menu-toggle { display: inline-flex; }
+  .menu-toggle { display: inline-flex; order: -1; }
+  .signin-mobile { display: inline-flex; height: 36px; padding: 0 12px; gap: 6px; font-size: .82rem; }
+  .nav-extra .signin { display: none; }
   .js .nav nav { display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0; width: auto; flex-direction: column; align-items: stretch; gap: 0; background: var(--card); border-bottom: 1px solid var(--line); box-shadow: 0 24px 40px rgba(0,0,0,.4); max-height: calc(100vh - 64px); overflow-y: auto; }
   .js .nav-open nav { display: flex; animation: menuIn .22s ease both; }
   .nav nav > a { padding: 16px 22px; border-top: 1px solid var(--line); font-size: 1.1rem; font-weight: 600; color: var(--text); }
   .nav nav > a:active, .nav nav > a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); }
   .nav-extra { justify-content: space-between; padding: 14px 22px 18px; border-top: 1px solid var(--line); }
   .lang-switch { height: 38px; padding: 0 16px; }
-  .signin { height: 38px; padding: 0 18px; }
+  .nav-extra .signin { height: 38px; padding: 0 18px; }
   .theme-switch button { width: 34px; height: 34px; }
   .menu-toggle[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 
