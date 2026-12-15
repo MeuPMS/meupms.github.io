@@ -53,4 +53,6 @@ Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros
 
 | 2026-12-15 | script, home e en/, 2 temas | 98 a 100 / 100 / 100 / 100; LCP 1,1 a 1,2 s; CLS 0 | Integrações com ícones, legendas e aba "Canais de venda" (Em breve) |
 
+| 2026-12-15 | script, home e en/, 2 temas (home repetida) | 97 a 100 / 100 / 100 / 100; LCP 1,1 a 1,2 s; CLS 0 | Logotipos das marcas nas integrações (SVG embutido, sem requisições). Uma execução isolada deu LCP 2,0 s; na repetição, 1,2 s |
+
 Registrar aqui as próximas medições.

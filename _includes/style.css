@@ -288,7 +288,7 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 }
 
 /* Integrações */
-.integ { margin: 56px 0; text-align: center; }
+.integ { margin: 56px 0; text-align: center; scroll-margin-top: 80px; }
 .eyebrow { font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; gap: 12px; }
 .eyebrow::before, .eyebrow::after { content: ""; width: 36px; height: 1px; background: var(--line); }
 .integ-tabs { display: none; }
@@ -313,6 +313,10 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 .integ-item small { font-size: .84rem; line-height: 1.4; color: var(--muted); }
 .integ-item.is-soon { border-style: dashed; background: color-mix(in srgb, var(--card) 70%, transparent); }
 .integ-item.is-soon .icon-box { background: color-mix(in srgb, var(--accent) 14%, var(--card)); color: var(--accent); box-shadow: none; }
+.logo-box { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; margin-bottom: 10px; }
+.logo-box .logo { width: 44px; height: 44px; color: var(--muted); opacity: .75; transition: color .25s, opacity .25s, transform .25s; }
+.integ-item.has-logo:hover .logo { color: var(--brand); opacity: 1; transform: scale(1.08); }
+[data-theme="dark"] .integ-item.has-logo:hover .logo { color: var(--brand-dark); }
 .soon { position: absolute; top: 10px; right: 10px; padding: 3px 9px; border-radius: 999px; font-size: .68rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
 @media (max-width: 760px) {
   .integ { margin: 40px 0; }

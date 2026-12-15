@@ -1,6 +1,7 @@
 # Integrações exibidas na home. soon: true mostra o selo "Em breve".
 # Só marcar sem "soon" o que o sistema já faz.
 pt:
+  anchor: integracoes
   eyebrow: Nossas integrações
   title: Como o MeuPMS conecta os sistemas do seu hotel?
   soon: Em breve
@@ -10,8 +11,8 @@ pt:
       icon: wallet
       text: Receba por PIX e cartão com a cobrança ligada à reserva, sem conferência manual.
       items:
-        - { name: PIX Sicoob, icon: bank, note: Cobrança por PIX ligada à reserva }
-        - { name: PagSeguro, icon: card, note: Pagamentos com cartão }
+        - { name: PIX Sicoob, logo: pix, color: "#32BCAD", icon: bank, note: Cobrança por PIX ligada à reserva }
+        - { name: PagSeguro, logo: pagseguro, color: "#F5B700", icon: card, note: Pagamentos com cartão }
     - id: fiscal
       label: Fiscal e governo
       icon: shield
@@ -37,12 +38,13 @@ pt:
       icon: globe
       text: Em breve, venda em canais de reserva e metabuscadores com disponibilidade e tarifas sincronizadas.
       items:
-        - { name: Booking.com, icon: bed, note: Agência de viagens online, soon: true }
-        - { name: Expedia, icon: plane, note: Agência de viagens online, soon: true }
-        - { name: Airbnb, icon: home, note: Hospedagem por temporada, soon: true }
-        - { name: Google, icon: search, note: Google Hotel Ads, soon: true }
-        - { name: Trivago, icon: globe, note: Metabuscador de hotéis, soon: true }
+        - { name: Booking.com, logo: booking, color: "#003A9A", dark: "#4C8DF6", icon: bed, note: Agência de viagens online, soon: true }
+        - { name: Expedia, logo: expedia, color: "#191E3B", dark: "#FDDB32", icon: plane, note: Agência de viagens online, soon: true }
+        - { name: Airbnb, logo: airbnb, color: "#FF5A5F", icon: home, note: Hospedagem por temporada, soon: true }
+        - { name: Google, logo: google, color: "#4285F4", icon: search, note: Google Hotel Ads, soon: true }
+        - { name: trivago, logo: trivago, color: "#E32851", icon: globe, note: Metabuscador de hotéis, soon: true }
 en:
+  anchor: integrations
   eyebrow: Our integrations
   title: How does MeuPMS connect your hotel's systems?
   soon: Coming soon
@@ -52,8 +54,8 @@ en:
       icon: wallet
       text: Get paid by PIX and card with the charge tied to the reservation, no manual reconciliation.
       items:
-        - { name: PIX Sicoob, icon: bank, note: PIX charges tied to the reservation }
-        - { name: PagSeguro, icon: card, note: Card payments }
+        - { name: PIX Sicoob, logo: pix, color: "#32BCAD", icon: bank, note: PIX charges tied to the reservation }
+        - { name: PagSeguro, logo: pagseguro, color: "#F5B700", icon: card, note: Card payments }
     - id: fiscal
       label: Tax and government
       icon: shield
@@ -79,8 +81,8 @@ en:
       icon: globe
       text: Coming soon, sell on booking channels and metasearch engines with availability and rates in sync.
       items:
-        - { name: Booking.com, icon: bed, note: Online travel agency, soon: true }
-        - { name: Expedia, icon: plane, note: Online travel agency, soon: true }
-        - { name: Airbnb, icon: home, note: Vacation rentals, soon: true }
-        - { name: Google, icon: search, note: Google Hotel Ads, soon: true }
-        - { name: Trivago, icon: globe, note: Hotel metasearch, soon: true }
+        - { name: Booking.com, logo: booking, color: "#003A9A", dark: "#4C8DF6", icon: bed, note: Online travel agency, soon: true }
+        - { name: Expedia, logo: expedia, color: "#191E3B", dark: "#FDDB32", icon: plane, note: Online travel agency, soon: true }
+        - { name: Airbnb, logo: airbnb, color: "#FF5A5F", icon: home, note: Vacation rentals, soon: true }
+        - { name: Google, logo: google, color: "#4285F4", icon: search, note: Google Hotel Ads, soon: true }
+        - { name: trivago, logo: trivago, color: "#E32851", icon: globe, note: Hotel metasearch, soon: true }
