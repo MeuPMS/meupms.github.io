@@ -18,8 +18,8 @@ pt:
       icon: shield
       text: Emita nota de serviço e envie a ficha de hóspedes com menos digitação e mais conformidade.
       items:
-        - { name: NFS-e, wordmark: "NFS<small>e</small>", color: "#1E8A4C", dark: "#3DBE6E", icon: file, note: Nota fiscal de serviço eletrônica }
-        - { name: FNRH, wordmark: FNRH, color: "#1351B4", dark: "#5992ED", icon: id, note: Ficha Nacional de Registro de Hóspedes }
+        - { name: NFS-e, img: logo-nfse.webp, img_w: 113, icon: file, note: Nota fiscal de serviço eletrônica }
+        - { name: FNRH, img: logo-fnrh.webp, img_w: 29, icon: id, note: Ficha Nacional de Registro de Hóspedes }
     - id: consultas
       label: Consultas
       icon: search
@@ -27,12 +27,6 @@ pt:
       items:
         - { name: CNPJ, icon: building, note: Dados da empresa preenchidos sozinhos }
         - { name: CEP, icon: pin, note: Endereço completo a partir do CEP }
-    - id: api
-      label: API
-      icon: code
-      text: Uma API REST versionada para integrar o MeuPMS ao seu site e a outros sistemas.
-      items:
-        - { name: API REST, icon: code, note: Versionada e documentada }
     - id: canais
       label: Canais de venda
       icon: globe
@@ -61,8 +55,8 @@ en:
       icon: shield
       text: Issue service invoices and submit guest registration with less typing and more compliance.
       items:
-        - { name: NFS-e, wordmark: "NFS<small>e</small>", color: "#1E8A4C", dark: "#3DBE6E", icon: file, note: Brazilian electronic service invoice }
-        - { name: FNRH, wordmark: FNRH, color: "#1351B4", dark: "#5992ED", icon: id, note: Brazilian national guest registration }
+        - { name: NFS-e, img: logo-nfse.webp, img_w: 113, icon: file, note: Brazilian electronic service invoice }
+        - { name: FNRH, img: logo-fnrh.webp, img_w: 29, icon: id, note: Brazilian national guest registration }
     - id: lookups
       label: Lookups
       icon: search
@@ -70,12 +64,6 @@ en:
       items:
         - { name: CNPJ, icon: building, note: Company data filled in for you }
         - { name: CEP, icon: pin, note: Full address from the postal code }
-    - id: api
-      label: API
-      icon: code
-      text: A versioned REST API to connect MeuPMS to your website and other systems.
-      items:
-        - { name: REST API, icon: code, note: Versioned and documented }
     - id: channels
       label: Sales channels
       icon: globe

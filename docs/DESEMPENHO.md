@@ -57,4 +57,6 @@ Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros
 
 | 2026-12-15 | script, home e en/, 2 temas | 97 a 100 / 100 / 100 / 100; LCP 1,1 a 1,2 s; CLS 0 | Marcas tipográficas da NFS-e e da FNRH. TBT e Max Potential FID oscilam por causa do script do GA |
 
+| 2026-12-15 | script, home e en/, 2 temas | 99 a 100 / 100 / 100 / 100; LCP 1,1 s; CLS 0 | Logos oficiais da NFS-e e da FNRH (WebP 8 KB e 5 KB, lazy); aba API removida |
+
 Registrar aqui as próximas medições.
