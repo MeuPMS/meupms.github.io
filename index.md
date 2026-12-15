@@ -32,6 +32,8 @@ alt_url: /en/
 {% endfor %}
 </div>
 
+{% include integrations.html %}
+
 <section class="showcase">
   <img class="shot" src="{{ '/assets/img/hotel-site-home.webp' | relative_url }}" width="1100" height="526" loading="lazy" alt="Site do Hotel dos Nobres">
   <div>

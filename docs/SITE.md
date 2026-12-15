@@ -55,3 +55,6 @@ docs/  scripts/        documentação e ferramentas (não publicadas)
 
 ## Publicar
 Commit e push na `main`. O GitHub Pages gera o site em 1 a 2 minutos. Status: `gh api repos/MeuPMS/meupms.github.io/pages`.
+
+## Seção de integrações (home)
+`_includes/integrations.html`, dados em `_data/integrations.yml` (chaves `pt` e `en`). Abas acessíveis (setas, Home, End) feitas em `assets/js/main.js`; sem JavaScript todos os painéis aparecem. Só listar integrações que o sistema realmente tem; os nomes são texto, sem logotipos de terceiros. Para adicionar uma aba ou item, editar o YAML nos dois idiomas.

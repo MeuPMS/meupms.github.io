@@ -1,0 +1,17 @@
+{% assign l = page.lang | default: "pt" %}{% assign d = site.data.integrations[l] %}
+<section class="integ" data-integ>
+  <p class="eyebrow">{{ d.eyebrow }}</p>
+  <h2 class="section-title">{{ d.title }}</h2>
+  <div class="integ-tabs" role="tablist">
+    {%- for t in d.tabs %}
+    <button type="button" role="tab" id="tab-{{ t.id }}" aria-controls="panel-{{ t.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{% include icon.html name=t.icon %}<span>{{ t.label }}</span></button>
+    {%- endfor %}
+  </div>
+  {%- for t in d.tabs %}
+  <div class="integ-panel" role="tabpanel" id="panel-{{ t.id }}" aria-labelledby="tab-{{ t.id }}">
+    <h3>{{ t.label }}</h3>
+    <p>{{ t.text }}</p>
+    <ul class="integ-logos">{% for i in t.items %}<li>{{ i }}</li>{% endfor %}</ul>
+  </div>
+  {%- endfor %}
+</section>

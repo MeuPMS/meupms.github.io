@@ -49,4 +49,6 @@ Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros
 
 | 2026-12-07 | script, home, en/ e planos, 2 temas | 97 a 100 / 100 / 100 / 100; LCP 0,8 a 1,1 s; CLS 0 | Após Google Analytics (gtag async), CSS embutido no `<head>` (sem requisição bloqueante) e `main.js` com `defer` no `<head>`. Oscilação de 1 a 3 pontos vem do "Max Potential FID" (script do GA); variou entre execuções |
 
+| 2026-12-15 | script, home e en/, 2 temas | 97 a 100 / 100 / 100 / 100; LCP 1,1 a 1,2 s; CLS 0 | Nova seção de integrações (abas) na home; mesma oscilação de 1 a 3 pontos por causa do script do GA |
+
 Registrar aqui as próximas medições.

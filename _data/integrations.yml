@@ -1,0 +1,48 @@
+pt:
+  eyebrow: Nossas integrações
+  title: Como o MeuPMS conecta os sistemas do seu hotel?
+  tabs:
+    - id: pagamentos
+      label: Pagamentos
+      icon: wallet
+      text: Receba por PIX e cartão com a cobrança ligada à reserva, sem conferência manual.
+      items: [PIX · Sicoob, PagSeguro]
+    - id: fiscal
+      label: Fiscal e governo
+      icon: shield
+      text: Emita nota de serviço e envie a ficha de hóspedes com menos digitação e mais conformidade.
+      items: [NFS-e, FNRH]
+    - id: consultas
+      label: Consultas
+      icon: pin
+      text: Preencha o cadastro de hóspedes e empresas automaticamente a partir do CNPJ e do CEP.
+      items: [CNPJ, CEP]
+    - id: api
+      label: API
+      icon: code
+      text: Uma API REST versionada para integrar o MeuPMS ao seu site e a outros sistemas.
+      items: [API REST]
+en:
+  eyebrow: Our integrations
+  title: How does MeuPMS connect your hotel's systems?
+  tabs:
+    - id: payments
+      label: Payments
+      icon: wallet
+      text: Get paid by PIX and card with the charge tied to the reservation, no manual reconciliation.
+      items: [PIX · Sicoob, PagSeguro]
+    - id: fiscal
+      label: Tax and government
+      icon: shield
+      text: Issue service invoices and submit guest registration with less typing and more compliance.
+      items: [NFS-e, FNRH]
+    - id: lookups
+      label: Lookups
+      icon: pin
+      text: Fill in guest and company records automatically from the CNPJ and postal code (CEP).
+      items: [CNPJ, CEP]
+    - id: api
+      label: API
+      icon: code
+      text: A versioned REST API to connect MeuPMS to your website and other systems.
+      items: [REST API]
