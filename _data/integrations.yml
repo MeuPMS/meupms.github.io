@@ -18,8 +18,8 @@ pt:
       icon: shield
       text: Emita nota de serviço e envie a ficha de hóspedes com menos digitação e mais conformidade.
       items:
-        - { name: NFS-e, icon: file, note: Nota fiscal de serviço eletrônica }
-        - { name: FNRH, icon: id, note: Ficha Nacional de Registro de Hóspedes }
+        - { name: NFS-e, wordmark: "NFS<small>e</small>", color: "#1E8A4C", dark: "#3DBE6E", icon: file, note: Nota fiscal de serviço eletrônica }
+        - { name: FNRH, wordmark: FNRH, color: "#1351B4", dark: "#5992ED", icon: id, note: Ficha Nacional de Registro de Hóspedes }
     - id: consultas
       label: Consultas
       icon: search
@@ -61,8 +61,8 @@ en:
       icon: shield
       text: Issue service invoices and submit guest registration with less typing and more compliance.
       items:
-        - { name: NFS-e, icon: file, note: Brazilian electronic service invoice }
-        - { name: FNRH, icon: id, note: Brazilian national guest registration }
+        - { name: NFS-e, wordmark: "NFS<small>e</small>", color: "#1E8A4C", dark: "#3DBE6E", icon: file, note: Brazilian electronic service invoice }
+        - { name: FNRH, wordmark: FNRH, color: "#1351B4", dark: "#5992ED", icon: id, note: Brazilian national guest registration }
     - id: lookups
       label: Lookups
       icon: search

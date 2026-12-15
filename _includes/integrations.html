@@ -13,7 +13,7 @@
     <p>{{ t.text }}</p>
     <ul class="integ-logos">
       {%- for i in t.items %}
-      <li class="integ-item{% if i.soon %} is-soon{% endif %}{% if i.logo %} has-logo{% endif %}"{% if i.logo %} style="--brand:{{ i.color }};--brand-dark:{{ i.dark | default: i.color }}"{% endif %}>{% if i.soon %}<span class="soon">{{ d.soon }}</span>{% endif %}{% if i.logo %}<span class="logo-box">{% include logo.html name=i.logo %}</span>{% else %}<span class="icon-box">{% include icon.html name=i.icon %}</span>{% endif %}<strong>{{ i.name }}</strong><small>{{ i.note }}</small></li>
+      <li class="integ-item{% if i.soon %} is-soon{% endif %}{% if i.logo or i.wordmark %} has-logo{% endif %}"{% if i.logo or i.wordmark %} style="--brand:{{ i.color }};--brand-dark:{{ i.dark | default: i.color }}"{% endif %}>{% if i.soon %}<span class="soon">{{ d.soon }}</span>{% endif %}{% if i.logo %}<span class="logo-box">{% include logo.html name=i.logo %}</span>{% elsif i.wordmark %}<span class="logo-box"><span class="wordmark" aria-hidden="true">{{ i.wordmark }}</span></span>{% else %}<span class="icon-box">{% include icon.html name=i.icon %}</span>{% endif %}<strong>{{ i.name }}</strong><small>{{ i.note }}</small></li>
       {%- endfor %}
     </ul>
   </div>

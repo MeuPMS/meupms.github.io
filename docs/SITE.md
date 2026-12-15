@@ -57,8 +57,10 @@ docs/  scripts/        documentação e ferramentas (não publicadas)
 Commit e push na `main`. O GitHub Pages gera o site em 1 a 2 minutos. Status: `gh api repos/MeuPMS/meupms.github.io/pages`.
 
 ## Seção de integrações (home)
-`_includes/integrations.html`, dados em `_data/integrations.yml` (chaves `pt` e `en`). Abas acessíveis (setas, Home, End) feitas em `assets/js/main.js`; sem JavaScript todos os painéis aparecem. Cada item tem `name`, `icon` (de `_includes/icon.html`), opcionalmente `logo` (de `_includes/logo.html`) com `color` e `dark` (cor da marca no hover, tema claro e escuro), `note` e, se ainda não existir, `soon: true` (selo "Em breve"). Só listar sem `soon` o que o sistema realmente faz; os nomes são texto.
+`_includes/integrations.html`, dados em `_data/integrations.yml` (chaves `pt` e `en`). Abas acessíveis (setas, Home, End) feitas em `assets/js/main.js`; sem JavaScript todos os painéis aparecem. Cada item tem `name`, `icon` (de `_includes/icon.html`), opcionalmente `logo` (de `_includes/logo.html`) ou `wordmark` (marca em texto, aceita HTML) com `color` e `dark` (cor da marca no hover, tema claro e escuro), `note` e, se ainda não existir, `soon: true` (selo "Em breve"). Só listar sem `soon` o que o sistema realmente faz; os nomes são texto.
 
 Logotipos de marcas (`_includes/logo.html`): caminhos SVG do Simple Icons (simpleicons.org, licença CC0), embutidos no HTML para não gerar requisições. Aparecem em cinza e ganham a cor da marca no hover. Sicoob não tem logo no Simple Icons, então o item "PIX Sicoob" usa o logo do PIX. Para adicionar uma marca: baixar `https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/<slug>.svg`, copiar o `d` do `<path>` para um novo `when` no `logo.html`. Os logotipos são marcas registradas: seguir as regras de uso de cada empresa.
+
+NFS-e e FNRH não têm logotipo em SVG disponível (a FNRH não tem logo; a NFS-e só aparece em imagens do portal), então usam `wordmark` nas cores oficiais (verde da NFS-e, azul gov.br).
 
 A seção tem âncora: `/#integracoes` (PT) e `/en/#integrations` (EN). Para adicionar uma aba ou item, editar o YAML nos dois idiomas.
