@@ -1,0 +1,368 @@
+# Catálogo das integrações do MeuPMS.
+# Usado na home (_includes/integrations.html), em /integracoes/ e nas páginas de cada integração.
+# status: ativo (o sistema já faz) ou breve (em desenvolvimento; mostra o selo "Em breve").
+# Só use "ativo" para o que o sistema realmente faz.
+# Logo: "logo" (SVG de _includes/logo.html, com color/dark) ou "img" + "img_w" (imagem em assets/img/, altura 44 px).
+# Ao adicionar um item, rode: ruby scripts/gerar-integracoes.rb (cria as páginas em integracoes/ e en/integrations/).
+
+categorias:
+  pt:
+    pagamentos: Pagamentos
+    fiscal: Fiscal e governo
+    consultas: Consultas
+    canais: Canais de venda
+  en:
+    pagamentos: Payments
+    fiscal: Tax and government
+    consultas: Lookups
+    canais: Sales channels
+
+status:
+  pt: { ativo: Disponível, breve: Em breve }
+  en: { ativo: Available, breve: Coming soon }
+
+textos:
+  pt:
+    title: Integrações
+    h1: Integrações do <span>MeuPMS</span>
+    lead: Conecte o MeuPMS aos meios de pagamento, aos sistemas do governo e aos canais de venda que o seu hotel já usa.
+    filter: Filtrar por categoria
+    all: Todas
+    see: Ver integração
+    back: Todas as integrações
+    about: Sobre a integração
+    how: Como funciona com o MeuPMS
+    soon_note: Esta integração está em desenvolvimento. Fale com a gente para saber quando ela chega ao seu hotel.
+    others: Outras integrações
+  en:
+    title: Integrations
+    h1: <span>MeuPMS</span> integrations
+    lead: Connect MeuPMS to the payment methods, government systems and sales channels your hotel already uses.
+    filter: Filter by category
+    all: All
+    see: See integration
+    back: All integrations
+    about: About the integration
+    how: How it works with MeuPMS
+    soon_note: This integration is under development. Talk to us to find out when it reaches your hotel.
+    others: Other integrations
+
+itens:
+  - slug: pix-sicoob
+    name: PIX Sicoob
+    cat: pagamentos
+    status: ativo
+    logo: pix
+    color: "#32BCAD"
+    pt:
+      note: Cobrança por PIX ligada à reserva
+      summary: Gere cobranças PIX pelo Sicoob direto da reserva e acompanhe o recebimento sem sair do MeuPMS.
+      headline: Receba por PIX sem sair da reserva
+      about:
+        - O PIX é o meio de pagamento instantâneo do Banco Central, usado por quase todos os hóspedes brasileiros. Com a integração ao Sicoob, o MeuPMS gera a cobrança PIX a partir da própria reserva.
+        - O valor, o hóspede e a reserva ficam ligados à cobrança, o que facilita a conferência no financeiro e evita lançamentos manuais.
+      how:
+        - Cobrança PIX gerada a partir da reserva
+        - Recebimento registrado no financeiro do hotel
+        - Conta e credenciais do próprio hotel no Sicoob
+    en:
+      note: PIX charges tied to the reservation
+      summary: Create PIX charges through Sicoob straight from the reservation and track payment without leaving MeuPMS.
+      headline: Get paid by PIX without leaving the reservation
+      about:
+        - PIX is the Brazilian Central Bank's instant payment method, used by almost every Brazilian guest. With the Sicoob integration, MeuPMS creates the PIX charge from the reservation itself.
+        - The amount, the guest and the reservation stay linked to the charge, which makes reconciliation easier and avoids manual entries.
+      how:
+        - PIX charge created from the reservation
+        - Payment recorded in the hotel's finance module
+        - The hotel's own Sicoob account and credentials
+
+  - slug: pagseguro
+    name: PagSeguro
+    cat: pagamentos
+    status: ativo
+    logo: pagseguro
+    color: "#F5B700"
+    pt:
+      note: Pagamentos com cartão
+      summary: Receba pagamentos com cartão pelo PagSeguro com o valor ligado à reserva no MeuPMS.
+      headline: Cartão de crédito integrado à reserva
+      about:
+        - O PagSeguro é uma das plataformas de pagamento mais usadas no Brasil. Integrado ao MeuPMS, permite receber pagamentos com cartão mantendo o valor ligado à reserva.
+        - Assim o financeiro do hotel sabe o que foi pago, por quem e em qual reserva, sem planilhas paralelas.
+      how:
+        - Pagamento com cartão ligado à reserva
+        - Recebimentos e taxas no financeiro do hotel
+        - Conta do próprio hotel no PagSeguro
+    en:
+      note: Card payments
+      summary: Take card payments through PagSeguro with the amount tied to the reservation in MeuPMS.
+      headline: Credit card payments tied to the reservation
+      about:
+        - PagSeguro is one of the most used payment platforms in Brazil. Integrated with MeuPMS, it lets the hotel take card payments while keeping the amount tied to the reservation.
+        - The hotel's finance team knows what was paid, by whom and for which reservation, without side spreadsheets.
+      how:
+        - Card payment tied to the reservation
+        - Receivables and fees in the hotel's finance module
+        - The hotel's own PagSeguro account
+
+  - slug: nfs-e
+    name: NFS-e
+    cat: fiscal
+    status: ativo
+    img: logo-nfse.webp
+    img_w: 113
+    pt:
+      note: Nota fiscal de serviço eletrônica
+      summary: Emita a Nota Fiscal de Serviço eletrônica da hospedagem a partir do MeuPMS.
+      headline: Nota fiscal de serviço sem redigitação
+      about:
+        - A NFS-e é a nota fiscal eletrônica de prestação de serviços, como a hospedagem. O MeuPMS usa os dados da reserva e do hóspede para emitir a nota, sem redigitar informações em outro sistema.
+        - Menos digitação significa menos erros e mais tempo para a recepção cuidar do hóspede.
+      how:
+        - Emissão a partir dos dados da reserva e do hóspede
+        - Nota ligada ao financeiro do hotel
+        - Dados fiscais do próprio hotel
+    en:
+      note: Brazilian electronic service invoice
+      summary: Issue the Brazilian electronic service invoice (NFS-e) for the stay from MeuPMS.
+      headline: Service invoices without retyping
+      about:
+        - The NFS-e is Brazil's electronic invoice for services such as lodging. MeuPMS uses the reservation and guest data to issue it, without retyping information into another system.
+        - Less typing means fewer mistakes and more time for the front desk to take care of guests.
+      how:
+        - Issued from the reservation and guest data
+        - Invoice linked to the hotel's finance module
+        - The hotel's own tax details
+
+  - slug: fnrh
+    name: FNRH
+    cat: fiscal
+    status: ativo
+    img: logo-fnrh.webp
+    img_w: 29
+    pt:
+      note: Ficha Nacional de Registro de Hóspedes
+      summary: Registre os hóspedes na FNRH Digital do Ministério do Turismo a partir do cadastro do MeuPMS.
+      headline: Ficha de hóspedes digital e em dia
+      about:
+        - A Ficha Nacional de Registro de Hóspedes (FNRH) é obrigatória para os meios de hospedagem no Brasil e hoje é digital, mantida pelo Ministério do Turismo.
+        - O MeuPMS aproveita o cadastro do hóspede feito na reserva e no check-in, com menos digitação e mais conformidade.
+      how:
+        - Dados do hóspede aproveitados do cadastro
+        - Menos digitação no check-in
+        - Ajuda o hotel a cumprir a obrigação legal
+    en:
+      note: Brazilian national guest registration
+      summary: Register guests in the Brazilian Ministry of Tourism's digital FNRH from the MeuPMS guest records.
+      headline: Digital guest registration, always up to date
+      about:
+        - The FNRH (Brazilian national guest registration form) is mandatory for lodging businesses in Brazil and is now digital, run by the Ministry of Tourism.
+        - MeuPMS reuses the guest data captured at booking and check-in, with less typing and more compliance.
+      how:
+        - Guest data reused from the records
+        - Less typing at check-in
+        - Helps the hotel meet the legal requirement
+
+  - slug: cnpj
+    name: CNPJ
+    cat: consultas
+    status: ativo
+    icon: building
+    pt:
+      note: Dados da empresa preenchidos sozinhos
+      summary: Digite o CNPJ e o MeuPMS preenche razão social e endereço da empresa automaticamente.
+      headline: Cadastro de empresas em segundos
+      about:
+        - Hospedagens corporativas exigem o cadastro da empresa. Com a consulta de CNPJ, basta informar o número para o MeuPMS buscar os dados públicos da empresa.
+        - Menos digitação e menos erros em notas e cobranças para empresas.
+      how:
+        - Busca pelo número do CNPJ
+        - Razão social e endereço preenchidos
+        - Útil para faturamento de empresas
+    en:
+      note: Company data filled in for you
+      summary: Type the CNPJ (Brazilian company ID) and MeuPMS fills in the company's legal name and address.
+      headline: Company records in seconds
+      about:
+        - Corporate stays need the company's records. With the CNPJ lookup, just enter the number and MeuPMS fetches the company's public data.
+        - Less typing and fewer mistakes on invoices and charges to companies.
+      how:
+        - Lookup by CNPJ number
+        - Legal name and address filled in
+        - Useful for corporate billing
+
+  - slug: cep
+    name: CEP
+    cat: consultas
+    status: ativo
+    icon: pin
+    pt:
+      note: Endereço completo a partir do CEP
+      summary: Informe o CEP e o MeuPMS completa o endereço do hóspede ou da empresa.
+      headline: Endereço completo a partir do CEP
+      about:
+        - O endereço é parte do cadastro do hóspede e da empresa. Com a consulta de CEP, o MeuPMS completa rua, bairro, cidade e estado a partir do código postal.
+        - O cadastro fica mais rápido e padronizado.
+      how:
+        - Busca pelo CEP
+        - Rua, bairro, cidade e estado preenchidos
+        - Cadastros mais padronizados
+    en:
+      note: Full address from the postal code
+      summary: Enter the CEP (Brazilian postal code) and MeuPMS completes the guest's or company's address.
+      headline: Full address from the postal code
+      about:
+        - The address is part of the guest and company records. With the CEP lookup, MeuPMS fills in street, district, city and state from the postal code.
+        - Records become faster to create and more consistent.
+      how:
+        - Lookup by CEP
+        - Street, district, city and state filled in
+        - More consistent records
+
+  - slug: booking
+    name: Booking.com
+    cat: canais
+    status: breve
+    logo: booking
+    color: "#003A9A"
+    dark: "#4C8DF6"
+    pt:
+      note: Agência de viagens online
+      summary: Venda suas acomodações na Booking.com com disponibilidade e tarifas sincronizadas com o MeuPMS.
+      headline: Venda na Booking.com com tudo sincronizado
+      about:
+        - A Booking.com é uma das maiores agências de viagens online do mundo e um dos principais canais de reserva de hotéis e pousadas no Brasil.
+        - A integração em desenvolvimento vai sincronizar disponibilidade e tarifas e trazer as reservas direto para o mapa de ocupação do MeuPMS, reduzindo o risco de overbooking.
+      how:
+        - Disponibilidade e tarifas sincronizadas
+        - Reservas recebidas no mapa de ocupação
+        - Menos risco de overbooking
+    en:
+      note: Online travel agency
+      summary: Sell your rooms on Booking.com with availability and rates in sync with MeuPMS.
+      headline: Sell on Booking.com with everything in sync
+      about:
+        - Booking.com is one of the world's largest online travel agencies and one of the main booking channels for hotels and guesthouses in Brazil.
+        - The integration under development will sync availability and rates and bring reservations straight into the MeuPMS occupancy map, reducing the risk of overbooking.
+      how:
+        - Availability and rates in sync
+        - Reservations received in the occupancy map
+        - Lower risk of overbooking
+
+  - slug: expedia
+    name: Expedia
+    cat: canais
+    status: breve
+    logo: expedia
+    color: "#191E3B"
+    dark: "#FDDB32"
+    pt:
+      note: Agência de viagens online
+      summary: Alcance os viajantes da Expedia com disponibilidade e tarifas sincronizadas com o MeuPMS.
+      headline: Alcance os viajantes da Expedia
+      about:
+        - A Expedia é uma agência de viagens online global, com grande presença entre viajantes internacionais.
+        - A integração em desenvolvimento vai sincronizar disponibilidade e tarifas e receber as reservas no MeuPMS, sem digitação manual.
+      how:
+        - Disponibilidade e tarifas sincronizadas
+        - Reservas recebidas no MeuPMS
+        - Mais visibilidade internacional
+    en:
+      note: Online travel agency
+      summary: Reach Expedia travelers with availability and rates in sync with MeuPMS.
+      headline: Reach Expedia travelers
+      about:
+        - Expedia is a global online travel agency with a strong presence among international travelers.
+        - The integration under development will sync availability and rates and receive reservations in MeuPMS, with no manual typing.
+      how:
+        - Availability and rates in sync
+        - Reservations received in MeuPMS
+        - More international visibility
+
+  - slug: airbnb
+    name: Airbnb
+    cat: canais
+    status: breve
+    logo: airbnb
+    color: "#FF5A5F"
+    pt:
+      note: Hospedagem por temporada
+      summary: Anuncie no Airbnb com o calendário sincronizado com o MeuPMS.
+      headline: Seu hotel também no Airbnb
+      about:
+        - O Airbnb reúne viajantes que buscam hospedagem por temporada e experiências locais, e cada vez mais hotéis e pousadas anunciam por lá.
+        - A integração em desenvolvimento vai sincronizar calendário e tarifas e receber as reservas no mapa de ocupação do MeuPMS.
+      how:
+        - Calendário e tarifas sincronizados
+        - Reservas recebidas no mapa de ocupação
+        - Novo público para o hotel
+    en:
+      note: Vacation rentals
+      summary: List on Airbnb with the calendar in sync with MeuPMS.
+      headline: Your hotel on Airbnb too
+      about:
+        - Airbnb brings together travelers looking for vacation stays and local experiences, and more and more hotels and guesthouses list there.
+        - The integration under development will sync calendar and rates and receive reservations in the MeuPMS occupancy map.
+      how:
+        - Calendar and rates in sync
+        - Reservations received in the occupancy map
+        - A new audience for the hotel
+
+  - slug: google-hotel-ads
+    name: Google Hotel Ads
+    cat: canais
+    status: breve
+    logo: google
+    color: "#4285F4"
+    pt:
+      note: Seu hotel nas buscas do Google
+      summary: Apareça nas buscas do Google e no Google Viagens com suas tarifas diretas.
+      headline: Apareça no Google e receba mais reservas diretas
+      about:
+        - O Google Hotel Ads e os links gratuitos de reserva mostram o site oficial do hotel, com preço e disponibilidade, nas buscas do Google, no Google Maps e no Google Viagens.
+        - A integração em desenvolvimento vai enviar tarifas e disponibilidade do MeuPMS ao Google, para o viajante reservar direto com o hotel, sem comissão de intermediários.
+      how:
+        - Tarifas e disponibilidade enviadas ao Google
+        - Destaque para o site oficial do hotel
+        - Mais reservas diretas, sem comissão
+    en:
+      note: Your hotel in Google search
+      summary: Show up in Google search and Google Travel with your direct rates.
+      headline: Show up on Google and get more direct bookings
+      about:
+        - Google Hotel Ads and free booking links show the hotel's official website, with price and availability, in Google Search, Google Maps and Google Travel.
+        - The integration under development will send MeuPMS rates and availability to Google, so travelers can book directly with the hotel, without intermediary commissions.
+      how:
+        - Rates and availability sent to Google
+        - The hotel's official site highlighted
+        - More direct bookings, no commission
+
+  - slug: trivago
+    name: trivago
+    cat: canais
+    status: breve
+    logo: trivago
+    color: "#E32851"
+    pt:
+      note: Metabuscador de hotéis
+      summary: Compare-se de igual para igual no trivago com as tarifas do seu site oficial.
+      headline: Seu preço direto no trivago
+      about:
+        - O trivago é um metabuscador que compara preços de hotéis em vários sites de reserva, incluindo o site oficial do hotel.
+        - A integração em desenvolvimento vai enviar as tarifas do MeuPMS ao trivago, para o viajante ver e escolher o preço direto do hotel.
+      how:
+        - Tarifas diretas enviadas ao trivago
+        - Comparação lado a lado com as agências
+        - Mais reservas pelo site oficial
+    en:
+      note: Hotel metasearch
+      summary: Compete on equal terms on trivago with your official website's rates.
+      headline: Your direct rate on trivago
+      about:
+        - trivago is a metasearch engine that compares hotel prices across booking sites, including the hotel's official website.
+        - The integration under development will send MeuPMS rates to trivago, so travelers can see and choose the hotel's direct price.
+      how:
+        - Direct rates sent to trivago
+        - Side-by-side comparison with the agencies
+        - More bookings through the official site

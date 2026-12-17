@@ -31,8 +31,9 @@ docs/  scripts/        documentação e ferramentas (não publicadas)
 | `/` | `/en/` | `index.md`, `en/index.md` |
 | `/recursos/` | `/en/features/` | `recursos.md`, `en/features.md` |
 | `/planos/` | `/en/plans/` | `planos.md`, `en/plans.md` |
-| `/hotel-dos-nobres/` | `/en/hotel/` | `hotel-dos-nobres.md`, `en/hotel.md` |
-| `/sobre/` | `/en/about/` | `sobre.md`, `en/about.md` |
+| `/casos/` | `/en/cases/` | `casos.md`, `en/cases.md` (10+ hotéis e o caso do Hotel dos Nobres) |
+| `/integracoes/` | `/en/integrations/` | `integracoes/index.md`, `en/integrations/index.md` (lista com filtro) |
+| `/integracoes/<slug>/` | `/en/integrations/<slug>/` | gerados por `scripts/gerar-integracoes.rb`, layout `_layouts/integracao.html` |
 | `/contato/` | `/en/contact/` | `contato.md`, `en/contact.md` |
 | `/privacidade/` | `/en/privacy/` | `privacidade.md`, `en/privacy.md` |
 | `/termos/` | `/en/terms/` | `termos.md`, `en/terms.md` |
@@ -64,3 +65,11 @@ Logotipos de marcas (`_includes/logo.html`): caminhos SVG do Simple Icons (simpl
 NFS-e e FNRH usam os logos oficiais em imagem (`assets/img/logo-nfse.webp` e `logo-fnrh.webp`, recortados só no símbolo): NFS-e da página "Logos da NFS-e" do portal gov.br/nfse (Biblioteca > Documentação técnica); FNRH da capa do "Manual de Uso - Módulo Hóspede" do Ministério do Turismo. Ficam em cinza e coloridos no hover (filtro CSS).
 
 A seção tem âncora: `/#integracoes` (PT) e `/en/#integrations` (EN). Para adicionar uma aba ou item, editar o YAML nos dois idiomas.
+
+## Integrações (catálogo, páginas e redirecionamentos)
+- **Catálogo único:** `_data/integracoes.yml` (categorias, status, textos e itens com conteúdo PT/EN). Alimenta a seção da home (`_includes/integrations.html`, abas por categoria, cartões numa linha só), a lista `/integracoes/` (`_includes/integ-list.html`) e a página de cada integração (`_layouts/integracao.html`).
+- **Nova integração:** adicionar o item no YAML (com `pt` e `en`) e rodar `ruby scripts/gerar-integracoes.rb`, que cria `integracoes/<slug>.md` e `en/integrations/<slug>.md`. Status `breve` mostra "Em breve" e um aviso de que está em desenvolvimento; só usar `ativo` para o que o sistema já faz.
+- **Logos:** `_includes/integ-logo.html` escolhe SVG (`logo`), imagem (`img`) ou ícone (`icon`). Coloridos na lista e nas páginas; cinza nos cartões, com cor no hover.
+
+## Endereços antigos
+Removidas as páginas Sobre e Hotel dos Nobres (o caso foi para `/casos/`). Os endereços antigos redirecionam com `jekyll-redirect-from` (plugin aceito pelo GitHub Pages): `/sobre/` → `/`, `/en/about/` → `/en/`, `/hotel-dos-nobres/` → `/casos/`, `/en/hotel/` → `/en/cases/` (campo `redirect_from` nas páginas de destino).

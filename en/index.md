@@ -4,6 +4,8 @@ title: Hotel management system (PMS)
 permalink: /en/
 description: "MeuPMS is a hotel management system (PMS) for hotels and guesthouses: reservations, occupancy map, rates and finance in one place."
 alt_url: /
+redirect_from:
+  - /en/about/
 ---
 
 <section class="hero hero-split">
@@ -41,7 +43,7 @@ alt_url: /
   <div>
     <h2>In production at Hotel dos Nobres</h2>
     <p>MeuPMS was born from the real operation of Hotel dos Nobres, in downtown Poços de Caldas, Brazil, and keeps evolving from it.</p>
-    <p><a class="btn btn-outline" href="{{ '/en/hotel/' | relative_url }}">See the case</a></p>
+    <p><a class="btn btn-outline" href="{{ '/en/cases/' | relative_url }}">See the case</a></p>
   </div>
 </section>
 

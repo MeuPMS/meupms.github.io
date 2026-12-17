@@ -6,15 +6,15 @@ pt:
   u_home: /
   u_features: /recursos/
   u_plans: /planos/
-  u_hotel: /hotel-dos-nobres/
-  u_about: /sobre/
+  u_hotel: /casos/
+  u_integrations: /integracoes/
   u_contact: /contato/
   u_privacy: /privacidade/
   u_terms: /termos/
   nav_features: Recursos
   nav_plans: Preços e Planos
-  nav_hotel: Casos de sucesso
-  nav_about: Sobre
+  nav_hotel: Casos
+  nav_integrations: Integrações
   nav_contact: Contato
   theme_group: Tema
   theme_system: Seguir o sistema
@@ -59,15 +59,15 @@ en:
   u_home: /en/
   u_features: /en/features/
   u_plans: /en/plans/
-  u_hotel: /en/hotel/
-  u_about: /en/about/
+  u_hotel: /en/cases/
+  u_integrations: /en/integrations/
   u_contact: /en/contact/
   u_privacy: /en/privacy/
   u_terms: /en/terms/
   nav_features: Features
   nav_plans: Pricing & Plans
-  nav_hotel: Success stories
-  nav_about: About
+  nav_hotel: Cases
+  nav_integrations: Integrations
   nav_contact: Contact
   theme_group: Theme
   theme_system: Follow system

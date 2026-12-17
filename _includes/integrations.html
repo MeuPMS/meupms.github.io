@@ -1,21 +1,23 @@
-{% assign l = page.lang | default: "pt" %}{% assign d = site.data.integrations[l] %}
+{% assign l = page.lang | default: "pt" %}{% assign d = site.data.integrations[l] %}{% assign cat = site.data.integracoes.categorias[l] %}{% assign st = site.data.integracoes.status[l] %}{% assign base = site.data.t[l].u_integrations %}
 <section class="integ" id="{{ d.anchor }}" data-integ>
   <p class="eyebrow">{{ d.eyebrow }}</p>
   <h2 class="section-title">{{ d.title }}</h2>
   <div class="integ-tabs" role="tablist">
     {%- for t in d.tabs %}
-    <button type="button" role="tab" id="tab-{{ t.id }}" aria-controls="panel-{{ t.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{% include icon.html name=t.icon %}<span>{{ t.label }}</span></button>
+    <button type="button" role="tab" id="tab-{{ t.cat }}" aria-controls="panel-{{ t.cat }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{% include icon.html name=t.icon %}<span>{{ cat[t.cat] }}</span></button>
     {%- endfor %}
   </div>
   {%- for t in d.tabs %}
-  <div class="integ-panel" role="tabpanel" id="panel-{{ t.id }}" aria-labelledby="tab-{{ t.id }}">
-    <h3>{{ t.label }}</h3>
+  <div class="integ-panel" role="tabpanel" id="panel-{{ t.cat }}" aria-labelledby="tab-{{ t.cat }}">
+    <h3>{{ cat[t.cat] }}</h3>
     <p>{{ t.text }}</p>
     <ul class="integ-logos">
-      {%- for i in t.items %}
-      <li class="integ-item{% if i.soon %} is-soon{% endif %}{% if i.logo or i.img %} has-logo{% endif %}"{% if i.logo %} style="--brand:{{ i.color }};--brand-dark:{{ i.dark | default: i.color }}"{% endif %}>{% if i.soon %}<span class="soon">{{ d.soon }}</span>{% endif %}{% if i.logo %}<span class="logo-box">{% include logo.html name=i.logo %}</span>{% elsif i.img %}<span class="logo-box"><img class="logo-img" src="{{ '/assets/img/' | append: i.img | relative_url }}" width="{{ i.img_w }}" height="44" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="icon-box">{% include icon.html name=i.icon %}</span>{% endif %}<strong>{{ i.name }}</strong><small>{{ i.note }}</small></li>
+      {%- assign items = site.data.integracoes.itens | where: "cat", t.cat %}
+      {%- for i in items %}
+      <li><a class="integ-item{% if i.status == 'breve' %} is-soon{% endif %}" href="{{ base | append: i.slug | append: '/' | relative_url }}">{% if i.status == 'breve' %}<span class="integ-soon">{{ st.breve }}</span>{% endif %}{% include integ-logo.html i=i %}<strong>{{ i.name }}</strong><small>{{ i[l].note }}</small></a></li>
       {%- endfor %}
     </ul>
   </div>
   {%- endfor %}
+  <p class="integ-all"><a class="btn btn-outline" href="{{ base | relative_url }}">{{ d.all }}</a></p>
 </section>

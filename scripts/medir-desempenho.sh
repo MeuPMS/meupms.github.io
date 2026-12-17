@@ -7,7 +7,7 @@ set -e
 cd "$(dirname "$0")/.."
 CHROME_PATH="${CHROME_PATH:-/c/Program Files/Google/Chrome/Application/chrome.exe}"
 export CHROME_PATH
-PAGES=("$@"); [ ${#PAGES[@]} -eq 0 ] && PAGES=("" "recursos/" "planos/" "hotel-dos-nobres/" "contato/" "sobre/" "privacidade/" "en/" "en/features/" "en/plans/" "en/hotel/" "en/contact/" "en/about/" "en/privacy/")
+PAGES=("$@"); [ ${#PAGES[@]} -eq 0 ] && PAGES=("" "recursos/" "integracoes/" "integracoes/google-hotel-ads/" "casos/" "planos/" "contato/" "privacidade/" "en/" "en/features/" "en/integrations/" "en/integrations/nfs-e/" "en/cases/" "en/plans/" "en/contact/" "en/privacy/")
 
 bundle exec jekyll build >/dev/null
 TMP="$(mktemp -d)"

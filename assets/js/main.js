@@ -73,6 +73,20 @@
     select(tabs[0]);
   });
 
+  /* ---------- Integrações (filtro por categoria) ---------- */
+  document.querySelectorAll("[data-integ-filter]").forEach(function (bar) {
+    var btns = [].slice.call(bar.querySelectorAll("button"));
+    var rows = [].slice.call(document.querySelectorAll(".integ-list li"));
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var c = b.getAttribute("data-cat");
+        btns.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        rows.forEach(function (r) { r.hidden = !!c && r.getAttribute("data-cat") !== c; });
+        rows.forEach(function (r) { var a = r.querySelector(".reveal"); if (a) a.classList.add("in"); });
+      });
+    });
+  });
+
   /* ---------- Formulário de contato (abre o WhatsApp) ---------- */
   var form = document.getElementById("contact-form");
   if (form) {

@@ -2,6 +2,8 @@
 layout: default
 description: "MeuPMS é um sistema de gestão hoteleira (PMS) para hotéis e pousadas: reservas, mapa de ocupação, tarifas e financeiro em um só lugar."
 alt_url: /en/
+redirect_from:
+  - /sobre/
 ---
 
 <section class="hero hero-split">
@@ -39,7 +41,7 @@ alt_url: /en/
   <div>
     <h2>Em produção no Hotel dos Nobres</h2>
     <p>O MeuPMS nasceu da operação real do Hotel dos Nobres, no centro de Poços de Caldas (MG), e evolui a partir dela.</p>
-    <p><a class="btn btn-outline" href="{{ '/hotel-dos-nobres/' | relative_url }}">Ver o caso</a></p>
+    <p><a class="btn btn-outline" href="{{ '/casos/' | relative_url }}">Ver o caso</a></p>
   </div>
 </section>
 

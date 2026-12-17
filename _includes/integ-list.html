@@ -1,0 +1,31 @@
+{%- assign l = page.lang | default: "pt" -%}
+{%- assign D = site.data.integracoes -%}{%- assign x = D.textos[l] -%}{%- assign base = site.data.t[l].u_integrations -%}
+<section class="hero">
+  <h1>{{ x.h1 }}</h1>
+  <p>{{ x.lead }}</p>
+</section>
+
+<div class="integ-filter" role="group" aria-label="{{ x.filter }}" data-integ-filter>
+  <button type="button" aria-pressed="true" data-cat="">{{ x.all }}</button>
+  {%- for c in D.categorias[l] %}
+  <button type="button" aria-pressed="false" data-cat="{{ c[0] }}">{{ c[1] }}</button>
+  {%- endfor %}
+</div>
+
+<ul class="integ-list">
+  {%- for i in D.itens %}
+  <li data-cat="{{ i.cat }}">
+    <a class="integ-row reveal" href="{{ base | append: i.slug | append: '/' | relative_url }}">
+      <span class="integ-row-logo">{% include integ-logo.html i=i %}</span>
+      <span class="integ-row-text">
+        <strong>{{ i.name }}</strong>
+        <span>{{ i[l].summary }}</span>
+        <span class="integ-tags"><span class="tag">{{ D.categorias[l][i.cat] }}</span></span>
+      </span>
+      <span class="status status-{{ i.status }}">{{ D.status[l][i.status] }}</span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
+
+{% include cta.html %}
