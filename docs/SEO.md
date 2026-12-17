@@ -13,7 +13,7 @@
 
 ## Domínio e HTTPS
 - `CNAME`: `meupms.com.br`. Certificado aprovado (válido até 2027-03-03) e **HTTPS obrigatório ligado** (via API do Pages: `https_enforced=true`).
-- **Pendente:** `url` do `_config.yml` ainda é `https://meupms.github.io` (ver [PENDENCIAS.md](PENDENCIAS.md)).
+- `url` do `_config.yml` é `https://meupms.com.br` (desde 2026-12-17): canonical, sitemap, Open Graph e hreflang usam o domínio próprio. Depois da troca, reenviar o sitemap no Google Search Console.
 
 ## Search Console
 Propriedade informada: `sc-domain:meupms.com.br` (domínio). A verificação é por **registro TXT no DNS**, não por arquivo ou meta tag. Depois: enviar o sitemap em *Sitemaps*. Para uma propriedade por prefixo de URL, descomente `webmaster_verifications` no `_config.yml`.

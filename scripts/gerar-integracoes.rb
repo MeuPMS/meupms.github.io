@@ -8,7 +8,7 @@ d["itens"].each do |i|
   { "pt" => ["integracoes", "/integracoes/", "/en/integrations/"], "en" => ["en/integrations", "/en/integrations/", "/integracoes/"] }.each do |l, (dir, base, alt)|
     c = i[l]
     fm = ["---", "layout: integracao", "slug: #{i['slug']}",
-          "title: #{q("#{i['name']} | #{d['textos'][l]['title']}")}",
+          "title: #{q(l == "pt" ? "Integração #{i['name']}" : "#{i['name']} integration")}",
           "description: #{q(c['summary'])}",
           "permalink: #{base}#{i['slug']}/", "alt_url: #{alt}#{i['slug']}/", "---", ""]
     File.write(File.join(root, dir, "#{i['slug']}.md"), fm.join("\n"))

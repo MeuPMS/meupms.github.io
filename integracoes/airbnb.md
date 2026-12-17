@@ -1,7 +1,7 @@
 ---
 layout: integracao
 slug: airbnb
-title: "Airbnb | Integrações"
+title: "Integração Airbnb"
 description: "Anuncie no Airbnb com o calendário sincronizado com o MeuPMS."
 permalink: /integracoes/airbnb/
 alt_url: /en/integrations/airbnb/

@@ -1,7 +1,7 @@
 # Pendências
 
 - [ ] **E-mail de contato**: preencher `email` em `_data/site.yml` (some das telas enquanto vazio). Com um e-mail do site, dá para ligar um serviço de formulário.
-- [ ] **`url` do `_config.yml`**: trocar de `https://meupms.github.io` para `https://meupms.com.br` (canonical, sitemap, Open Graph, hreflang). O domínio e o HTTPS já funcionam.
+- [x] **`url` do `_config.yml`**: trocado para `https://meupms.com.br` em 2026-12-17 (canonical, sitemap, Open Graph, hreflang e redirecionamentos).
 - [ ] **Google Search Console**: verificar a propriedade de domínio `meupms.com.br` (registro TXT no DNS) e enviar `https://meupms.com.br/sitemap.xml`.
 - [ ] **Capturas reais do sistema** (painel, mapa, financeiro) com dados fictícios, para trocar as ilustrações.
 - [ ] **O que cada plano inclui** e se o plano fundador tem limite de vagas ou prazo (`_data/pricing*.yml`).
