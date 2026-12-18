@@ -2,7 +2,7 @@
 # Usado na home (_includes/integrations.html), em /integracoes/ e nas páginas de cada integração.
 # status: ativo (o sistema já faz) ou breve (em desenvolvimento; mostra o selo "Em breve").
 # Só use "ativo" para o que o sistema realmente faz.
-# Logo: "logo" (SVG de _includes/logo.html, com color/dark) ou "img" + "img_w" (imagem em assets/img/, altura 44 px).
+# Logo: "logo" (SVG de _includes/logo.html, com color/dark), "svg" (logo colorido de _includes/logo-wide.html) ou "img" + "img_w" (imagem em assets/img/, altura 44 px).
 # Ao adicionar um item, rode: ruby scripts/gerar-integracoes.rb (cria as páginas em integracoes/ e en/integrations/).
 
 categorias:
@@ -366,3 +366,31 @@ itens:
         - Direct rates sent to trivago
         - Side-by-side comparison with the agencies
         - More bookings through the official site
+
+  - slug: agoda
+    name: Agoda
+    cat: canais
+    status: breve
+    svg: agoda
+    pt:
+      note: Agência de viagens online
+      summary: Venda seus quartos na Agoda com disponibilidade e tarifas sincronizadas com o MeuPMS.
+      headline: Seu hotel na Agoda
+      about:
+        - A Agoda é uma agência de viagens online com forte presença na Ásia e viajantes do mundo todo, incluindo quem visita o Brasil.
+        - A integração em desenvolvimento vai sincronizar disponibilidade e tarifas e receber as reservas no mapa de ocupação do MeuPMS, sem digitação manual.
+      how:
+        - Disponibilidade e tarifas sincronizadas
+        - Reservas recebidas no mapa de ocupação
+        - Novo público internacional
+    en:
+      note: Online travel agency
+      summary: Sell your rooms on Agoda with availability and rates in sync with MeuPMS.
+      headline: Your hotel on Agoda
+      about:
+        - Agoda is an online travel agency with a strong presence in Asia and travelers from all over the world, including those visiting Brazil.
+        - The integration under development will sync availability and rates and receive reservations in the MeuPMS occupancy map, with no manual typing.
+      how:
+        - Availability and rates in sync
+        - Reservations received in the occupancy map
+        - A new international audience

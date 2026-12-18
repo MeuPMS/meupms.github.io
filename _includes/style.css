@@ -323,6 +323,7 @@ ul { margin: 0 0 12px 20px; color: var(--muted); }
 .logo-box .logo { width: 44px; height: 44px; color: var(--brand); transition: color .25s, opacity .25s, transform .25s, filter .25s; }
 [data-theme="dark"] .logo-box .logo { color: var(--brand-dark); }
 .logo-img { height: 44px; width: auto; max-width: 100%; object-fit: contain; transition: filter .25s, opacity .25s, transform .25s; }
+.logo-svg { color: var(--text); }
 .integ-item .logo-box .logo { color: var(--muted); opacity: .75; }
 .integ-item .logo-img { filter: grayscale(1); opacity: .6; }
 .integ-item:hover .logo-box .logo { color: var(--brand); opacity: 1; transform: scale(1.08); }

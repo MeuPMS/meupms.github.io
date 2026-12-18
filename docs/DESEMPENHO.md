@@ -60,5 +60,6 @@ Preferir SVG/WebP; sempre `width`, `height`, `alt`; nada de scripts de terceiros
 | 2026-12-15 | script, home e en/, 2 temas | 99 a 100 / 100 / 100 / 100; LCP 1,1 s; CLS 0 | Logos oficiais da NFS-e e da FNRH (WebP 8 KB e 5 KB, lazy); aba API removida |
 
 | 2026-12-17 | script, home, integracoes/, en/integrations/, integracoes/google-hotel-ads/, en/integrations/nfs-e/, casos/, en/cases/; 2 temas | 97 a 100 / 100 / 100 / 100; LCP 0,9 a 1,2 s; CLS 0 | Novas páginas Integrações (lista e uma por integração) e Casos. Corrigidos: logo da NFS-e achatado no mobile (image-aspect-ratio) e contraste do selo "Disponível" (verde #166534). Home escuro deu LCP 2,3 s uma vez; na repetição, 1,2 s |
+| 2026-12-18 | script, home, integracoes/, integracoes/agoda/, en/integrations/agoda/; 2 temas | 97 a 100 / 100 / 100 / 100; LCP 0,9 a 1,1 s; CLS 0 | Novo canal Agoda (Em breve), logo SVG oficial embutido (texto com a cor do tema). Home com aviso max-potential-fid (script do GA), como antes |
 
 Registrar aqui as próximas medições.

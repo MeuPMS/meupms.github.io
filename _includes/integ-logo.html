@@ -1,6 +1,7 @@
 {%- comment -%}Logo de uma integração. Uso: {% include integ-logo.html i=item %} (item de _data/integracoes.yml){%- endcomment -%}
 {%- assign i = include.i -%}
 {%- if i.logo -%}<span class="logo-box" style="--brand:{{ i.color }};--brand-dark:{{ i.dark | default: i.color }}">{% include logo.html name=i.logo %}</span>
+{%- elsif i.svg -%}<span class="logo-box">{% include logo-wide.html name=i.svg %}</span>
 {%- elsif i.img -%}<span class="logo-box"><img class="logo-img" src="{{ '/assets/img/' | append: i.img | relative_url }}" width="{{ i.img_w }}" height="44" alt="" loading="lazy" decoding="async"></span>
 {%- else -%}<span class="icon-box">{% include icon.html name=i.icon %}</span>
 {%- endif -%}
